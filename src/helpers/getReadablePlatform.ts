@@ -2,7 +2,7 @@ import type { createTranslator, Messages } from "next-intl";
 import { Constants } from "@/lib/database.types";
 import type { Platform } from "@/lib/types";
 
-type PlatformTranslator = ReturnType<
+export type PlatformTranslator = ReturnType<
   typeof createTranslator<Messages, "storePlatform">
 >;
 

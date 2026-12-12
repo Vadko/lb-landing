@@ -43,6 +43,7 @@ export async function GameDetailArticle({
   otherTranslations,
 }: GameDetailArticleProps) {
   const t = await getTranslations();
+  const tPlatform = await getTranslations("storePlatform");
   const locale = await getLocale();
   const bannerUrl = getImageUrl(game.banner_path, game.updated_at);
   const logoUrl = getImageUrl(game.logo_path, game.updated_at);
@@ -224,7 +225,7 @@ export async function GameDetailArticle({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(generateFAQLD(t, game)),
+          __html: JSON.stringify(generateFAQLD(t, tPlatform, game)),
         }}
       />
       <script
