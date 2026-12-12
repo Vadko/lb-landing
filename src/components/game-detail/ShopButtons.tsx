@@ -1,4 +1,6 @@
-import { faSteam, faXbox } from "@fortawesome/free-brands-svg-icons";
+import { faBattleNet } from "@fortawesome/free-brands-svg-icons/faBattleNet";
+import { faSteam } from "@fortawesome/free-brands-svg-icons/faSteam";
+import { faXbox } from "@fortawesome/free-brands-svg-icons/faXbox";
 import { getTranslations } from "next-intl/server";
 import { faEA, faEpic, faGOG, faUbisoft } from "@/components/icons/BrandIcons";
 import { SvgIcon } from "@/components/ui/SvgIcon";
@@ -16,7 +18,8 @@ export async function ShopButtons({ game }: ShopButtonsProps) {
       game.epic_store_url ||
       game.xbox_store_url ||
       game.uplay_store_url ||
-      game.ea_store_url
+      game.ea_store_url ||
+      game.battlenet_store_url
   );
 
   if (!hasAnyStore) {
@@ -74,7 +77,7 @@ export async function ShopButtons({ game }: ShopButtonsProps) {
           href={game.uplay_store_url}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-secondary btn-uplay"
+          className="btn glass-bg btn-uplay"
         >
           <SvgIcon icon={faUbisoft} />
           {t("uplay")}
@@ -85,10 +88,21 @@ export async function ShopButtons({ game }: ShopButtonsProps) {
           href={game.ea_store_url}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-secondary btn-ea"
+          className="btn glass-bg btn-ea"
         >
           <SvgIcon icon={faEA} />
           {t("ea")}
+        </a>
+      )}
+      {game.battlenet_store_url && (
+        <a
+          href={game.battlenet_store_url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn glass-bg btn-battlenet"
+        >
+          <SvgIcon icon={faBattleNet} />
+          {t("battlenet")}
         </a>
       )}
     </div>

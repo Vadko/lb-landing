@@ -420,6 +420,7 @@ export const pl = {
       xbox: "Strona w Microsoft Store",
       uplay: "Strona w Ubisoft Store",
       ea: "Strona w EA App",
+      battlenet: "Strona w Battle.net",
     },
   },
   gameStatus: {
@@ -886,7 +887,7 @@ export const pl = {
         "Część funkcji działa na urządzeniu użytkownika bez wysyłania ich zawartości na serwer LBK.",
       items: {
         installedGames:
-          "<b>Wyszukiwanie zainstalowanych gier.</b> Aplikacja czyta pliki robocze Steam, Epic Games, GOG, EA, Xbox, Ubisoft Connect, Rockstar, Heroic i Lutris, aby ustalić zainstalowane gry i ich lokalizację. W systemie Windows aplikacja może też rozpoznawać te platformy po ich wpisach w rejestrze systemowym.",
+          "<b>Wyszukiwanie zainstalowanych gier.</b> Aplikacja czyta pliki robocze Steam, Epic Games, GOG, EA, Xbox, Ubisoft Connect, Battle.net, Rockstar, Heroic i Lutris, aby ustalić zainstalowane gry i ich lokalizację. W systemie Windows aplikacja może też rozpoznawać te platformy po ich wpisach w rejestrze systemowym.",
         accounts:
           "<b>Dane kont platform gier.</b> Z danych profilu Steam aplikacja odczytuje wyłącznie identyfikator liczbowy, aby dopasować Twoją bibliotekę gier do katalogu lokalizacji. Nie odczytuje loginu, pseudonimu, listy znajomych, historii zakupów, danych płatniczych ani korespondencji, nawet jeśli znajdują się w tym samym pliku. Z plików roboczych innych platform gier aplikacja odczytuje tylko dane potrzebne do znalezienia zainstalowanych gier i ich położenia na dysku.",
         steamLibrary:
@@ -1309,6 +1310,7 @@ export const pl = {
     xbox: "Xbox app",
     uplay: "Ubisoft Connect",
     ea: "EA App",
+    battlenet: "Battle.net",
     emulator: "Emulator",
     other: "Inna",
   },

@@ -1,4 +1,6 @@
 import type { createTranslator, Messages } from "next-intl";
+import type { PlatformTranslator } from "@/helpers/getReadablePlatform";
+import { licenseAnswerValues } from "./license-answer-values";
 import { type Game, isWorkshopTranslation } from "./types";
 
 type Translator = ReturnType<typeof createTranslator<Messages>>;
@@ -28,7 +30,11 @@ export function generateSoftwareApplicationLD(t: Translator, game: Game) {
   };
 }
 
-export function generateFAQLD(t: Translator, game: Game) {
+export function generateFAQLD(
+  t: Translator,
+  tPlatform: PlatformTranslator,
+  game: Game
+) {
   // The markup has to repeat the visible page text, otherwise Google sees one
   // answer and the user another
   const isWorkshop = isWorkshopTranslation(game);
@@ -63,13 +69,10 @@ export function generateFAQLD(t: Translator, game: Game) {
         name: t("gameFaq.licenseQuestionNamed", { game: game.name }),
         acceptedAnswer: {
           "@type": "Answer",
-          text: t("gameFaq.licenseAnswer", {
-            game: game.name,
-            source: "versions",
-            platforms: isWorkshop
-              ? "Steam"
-              : game.platforms?.join(", ") || "Steam, GOG, Epic Games",
-          }),
+          text: t(
+            "gameFaq.licenseAnswer",
+            licenseAnswerValues(tPlatform, game)
+          ),
         },
       },
     ],

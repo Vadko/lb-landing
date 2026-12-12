@@ -404,6 +404,7 @@ export const en = {
       xbox: "View on Microsoft Store",
       uplay: "View on Ubisoft Store",
       ea: "View in EA App",
+      battlenet: "View on Battle.net",
     },
   },
   gameStatus: {
@@ -858,7 +859,7 @@ export const en = {
         "Some features work on your device without sending their contents to LBK servers.",
       items: {
         installedGames:
-          "<b>Finding installed games.</b> The app reads service files from Steam, Epic Games, GOG, EA, Xbox, Ubisoft Connect, Rockstar, Heroic and Lutris to identify installed games and their locations. On Windows, the app may also detect these platforms through their system registry entries.",
+          "<b>Finding installed games.</b> The app reads service files from Steam, Epic Games, GOG, EA, Xbox, Ubisoft Connect, Battle.net, Rockstar, Heroic and Lutris to identify installed games and their locations. On Windows, the app may also detect these platforms through their system registry entries.",
         accounts:
           "<b>Gaming platform account data.</b> From your Steam profile data, the app reads only the numeric identifier needed to match your game library with the localization catalog. It does not read your login, nickname, friends list, purchase history, payment details or messages, even if they are in the same file. From other gaming platforms' service files, the app reads only the data needed to find installed games and their locations on disk.",
         steamLibrary:
@@ -1269,6 +1270,7 @@ export const en = {
     xbox: "Xbox app",
     uplay: "Ubisoft Connect",
     ea: "EA App",
+    battlenet: "Battle.net",
     emulator: "Emulator",
     other: "Other",
   },

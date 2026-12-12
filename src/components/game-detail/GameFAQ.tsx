@@ -1,5 +1,5 @@
 import { getTranslations } from "next-intl/server";
-import { getReadablePlatform } from "@/helpers/getReadablePlatform";
+import { licenseAnswerValues } from "@/lib/license-answer-values";
 import { type Game, isWorkshopTranslation } from "@/lib/types";
 
 interface GameFAQProps {
@@ -22,23 +22,7 @@ export async function GameFAQ({ game }: GameFAQProps) {
         </details>
         <details className="faq-item">
           <summary>{t("licenseQuestion")}</summary>
-          <p>
-            {/* Майстерня живе лише в Steam — решта магазинів для неї не існує */}
-            {t("licenseAnswer", {
-              game: game.name,
-              source:
-                !isWorkshop && game.platforms.includes("other")
-                  ? "launcher"
-                  : "versions",
-              platforms: isWorkshop
-                ? "Steam"
-                : game.platforms
-                    ?.map((platform) =>
-                      getReadablePlatform(tPlatform, platform)
-                    )
-                    .join(", ") || "Steam, GOG, Epic Games",
-            })}
-          </p>
+          <p>{t("licenseAnswer", licenseAnswerValues(tPlatform, game))}</p>
         </details>
         <details className="faq-item">
           <summary>{t("updateQuestion")}</summary>
