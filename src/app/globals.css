@@ -3859,15 +3859,23 @@ input[type="search"]::-webkit-search-decoration {
 .game-stat {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
   font-size: 0.875rem;
 }
 
-.game-stat span {
+.game-stat > span {
+  flex-shrink: 0;
   color: var(--text-sec);
 }
 
 .game-stat strong {
   color: var(--text-primary);
+  text-align: right;
+}
+
+.game-stat-platform {
+  white-space: nowrap;
 }
 
 /* Support Button */

@@ -8,6 +8,7 @@ import { faGlobe } from "@fortawesome/free-solid-svg-icons/faGlobe";
 import { faHeart } from "@fortawesome/free-solid-svg-icons/faHeart";
 import { faTrophy } from "@fortawesome/free-solid-svg-icons/faTrophy";
 import { getLocale, getTranslations } from "next-intl/server";
+import { Fragment } from "react";
 import { ShareButton } from "@/components/ui/ShareButton";
 import { SvgIcon } from "@/components/ui/SvgIcon";
 import { getReadablePlatform } from "@/helpers/getReadablePlatform";
@@ -115,9 +116,14 @@ export async function GameSidebar({ game }: GameSidebarProps) {
             <div className="game-stat">
               <span>{t("platforms")}</span>
               <strong>
-                {game.platforms
-                  .map((platform) => getReadablePlatform(tPlatform, platform))
-                  .join(", ")}
+                {game.platforms.map((platform, index) => (
+                  <Fragment key={platform}>
+                    {index > 0 && ", "}
+                    <span className="game-stat-platform">
+                      {getReadablePlatform(tPlatform, platform)}
+                    </span>
+                  </Fragment>
+                ))}
               </strong>
             </div>
           )}
