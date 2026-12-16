@@ -1,5 +1,7 @@
 import { faDiscord } from "@fortawesome/free-brands-svg-icons/faDiscord";
 import { faTelegram } from "@fortawesome/free-brands-svg-icons/faTelegram";
+import { faThreads } from "@fortawesome/free-brands-svg-icons/faThreads";
+import { faTwitch } from "@fortawesome/free-brands-svg-icons/faTwitch";
 import { faWindows } from "@fortawesome/free-brands-svg-icons/faWindows";
 import { faXTwitter } from "@fortawesome/free-brands-svg-icons/faXTwitter";
 import { faYoutube } from "@fortawesome/free-brands-svg-icons/faYoutube";
@@ -32,6 +34,8 @@ export async function GameSidebar({ game }: GameSidebarProps) {
     { url: game.discord, icon: faDiscord, label: "Discord" },
     { url: game.youtube, icon: faYoutube, label: "YouTube" },
     { url: game.twitter, icon: faXTwitter, label: "X" },
+    { url: game.threads, icon: faThreads, label: "Threads" },
+    { url: game.twitch, icon: faTwitch, label: "Twitch" },
     { url: game.website, icon: faGlobe, label: t("website") },
   ].filter((link) => link.url);
 
