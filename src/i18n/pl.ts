@@ -1474,7 +1474,7 @@ export const pl = {
     title: "Zasady korzystania dla tłumaczy",
     description:
       "Warunki publikowania tłumaczeń w LBK Launcher. Zasady dla zespołów i autorów ukrainizatorów gier.",
-    lastUpdated: "22 października 2026",
+    lastUpdated: "17 grudnia 2026",
     intro:
       "Witamy w społeczności! Ten dokument reguluje relacje między Tobą (tłumaczem) a zespołami <b>GameGlobe Localization</b> i <b>Little Bit</b> (dalej — <b>LBK Team</b>). Naszym celem jest zapewnianie graczom wysokiej jakości treści i dbanie o przejrzystość w tworzeniu lokalizacji.",
     rights: {
@@ -1496,7 +1496,7 @@ export const pl = {
     quality: {
       title: "2. Jakość treści i korzystanie z AI",
       original:
-        "<b>Język oryginału: </b> dodajemy wyłącznie tłumaczenia wykonane z języka oryginału, które zastępują w grze dowolny język poza rosyjskim. Stanowisko zespołu:",
+        "<b>Język oryginału: </b> dodajemy wyłącznie tłumaczenia, najlepiej wykonane z języka oryginału, które zastępują w grze dowolny język poza rosyjskim. Stanowisko zespołu:",
       originalOnly:
         "tylko tłumaczenie z języka oryginału pozwala stworzyć wartościowy produkt, a nie tłumaczenie z tłumaczenia.",
       noRuReplacement:

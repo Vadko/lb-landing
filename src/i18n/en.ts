@@ -1434,7 +1434,7 @@ export const en = {
     title: "Terms of use for translators",
     description:
       "Terms for publishing translations in LBK Launcher. Rules for teams and creators of Ukrainian game language patches.",
-    lastUpdated: "22 October 2026",
+    lastUpdated: "17 December 2026",
     intro:
       "Welcome to the community! This document governs the relationship between you (the translator) and the <b>GameGlobe Localization</b> and <b>Little Bit</b> teams (collectively, <b>LBK Team</b>). Our goal is to provide players with quality content and support transparency in localization development.",
     rights: {
@@ -1456,7 +1456,7 @@ export const en = {
     quality: {
       title: "2. Content quality and AI use",
       original:
-        "<b>Source language: </b> We only accept translations made from the original language that replace any in-game language other than Russian. Our position is:",
+        "<b>Source language: </b> We only accept translations, preferably made from the original language, that replace any in-game language other than Russian. Our position is:",
       originalOnly:
         "a quality product requires translating from the original language, rather than translating a translation.",
       noRuReplacement:
