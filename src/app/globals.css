@@ -4342,6 +4342,39 @@ input[type="search"]::-webkit-search-decoration {
   margin-top: 2px;
 }
 
+/* Callout */
+.setup-callout {
+  background: rgba(var(--color-main-rgb), 0.1);
+  border: 1px solid rgba(var(--color-main-rgb), 0.3);
+  border-radius: 8px;
+  padding: 16px;
+  color: var(--text-sec);
+  line-height: 1.6;
+}
+
+.setup-callout h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.setup-callout h3 svg {
+  color: var(--color-main);
+}
+
+.setup-callout .setup-steps {
+  margin: 8px 0;
+}
+
+.setup-callout code {
+  font-family: monospace;
+  color: var(--color-main);
+  overflow-wrap: anywhere;
+}
+
 /* Notes */
 /* Release Files Block */
 .setup-release-files-header {
