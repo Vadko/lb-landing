@@ -1160,6 +1160,21 @@ export const be = {
       stepRun: "Запусціце спампаваны файл",
       stepFollow: "Выконвайце інструкцыі на экране",
     },
+    windows7: {
+      title: "Запуск на Windows 7",
+      intro:
+        "Лаўнчар разлічаны на Windows 10 і навейшыя. На 64-бітнай Windows 7 SP1 яго можна запусціць праз VxKex — бясплатную староннюю праграму, якая дадае сістэме функцыі навейшых версій Windows.",
+      stepVxkex:
+        "Спампуйце файл <code>KexSetup_Release_….exe</code> са <link>старонкі VxKex на GitHub</link> і ўсталюйце праграму",
+      stepLauncher:
+        "Усталюйце лаўнчар праз усталёўшчык <code>LBK-Launcher-win-Setup.exe</code>",
+      stepProperties:
+        "Адкрыйце папку <code>%LocalAppData%\\Programs\\lbk-launcher</code>, націсніце правай кнопкай мышы на <code>LBK Launcher.exe</code> і выберыце «Уласцівасці»",
+      stepEnable:
+        "На ўкладцы VxKex адзначце «Enable VxKex for this program», націсніце «OK» і запусціце лаўнчар",
+      disclaimer:
+        "Гэта неафіцыйны спосаб, таму праца ўсіх функцый не гарантуецца. Калі лаўнчар перастане запускацца пасля абнаўлення, праверце, ці гэтая адзнака яшчэ стаіць.",
+    },
     macos: {
       title: "Усталяванне на macOS",
       armFile: "— для Apple Silicon",

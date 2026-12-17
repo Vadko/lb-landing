@@ -13,6 +13,7 @@ import { faGamepad } from "@fortawesome/free-solid-svg-icons/faGamepad";
 import { faStar } from "@fortawesome/free-solid-svg-icons/faStar";
 import { type Messages, useTranslations } from "next-intl";
 import { type ReactNode, useState, useSyncExternalStore } from "react";
+import { Windows7Note } from "@/components/setup/Windows7Note";
 import { CopyButton } from "@/components/ui/CopyButton";
 import { SvgIcon } from "@/components/ui/SvgIcon";
 import {
@@ -198,6 +199,8 @@ function WindowsInstructions({
           <li>{t("windows.stepFollow")}</li>
         </ol>
       </div>
+
+      <Windows7Note />
     </div>
   );
 }

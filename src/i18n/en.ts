@@ -1150,6 +1150,21 @@ export const en = {
       stepRun: "Run the downloaded file",
       stepFollow: "Follow the on-screen instructions",
     },
+    windows7: {
+      title: "Running on Windows 7",
+      intro:
+        "The launcher is built for Windows 10 and newer. On 64-bit Windows 7 SP1 you can run it with VxKex, a free third-party program that adds features of newer Windows versions to the system.",
+      stepVxkex:
+        "Download <code>KexSetup_Release_….exe</code> from the <link>VxKex page on GitHub</link> and install the program",
+      stepLauncher:
+        "Install the launcher with the <code>LBK-Launcher-win-Setup.exe</code> installer",
+      stepProperties:
+        "Open the <code>%LocalAppData%\\Programs\\lbk-launcher</code> folder, right-click <code>LBK Launcher.exe</code> and choose “Properties”",
+      stepEnable:
+        "On the VxKex tab, check “Enable VxKex for this program”, click “OK” and start the launcher",
+      disclaimer:
+        "This is an unofficial method, so we can’t guarantee that every feature will work. If the launcher stops starting after an update, check that this box is still ticked.",
+    },
     macos: {
       title: "Install on macOS",
       armFile: "— for Apple Silicon",
