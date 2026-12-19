@@ -102,15 +102,6 @@ export async function Footer() {
               </li>
               <li>
                 <a
-                  href="https://kuli.com.ua/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Kuli
-                </a>
-              </li>
-              <li>
-                <a
                   href="https://t.me/s/cloverdub"
                   target="_blank"
                   rel="noopener noreferrer"

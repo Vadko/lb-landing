@@ -13,12 +13,6 @@ export function PartnerSection() {
     height: number;
   }> = [
     {
-      name: "Kuli",
-      Logo: "/assets/Logo-kuli.png",
-      width: 58,
-      height: 40,
-    },
-    {
       name: "Prystanok",
       Logo: "/assets/Logo-Prystanok.svg",
       width: 43,

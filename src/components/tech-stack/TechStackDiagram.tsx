@@ -363,12 +363,6 @@ const initialNodes: Node[] = [
     data: { label: "Google Analytics" },
   },
   {
-    id: "kuli",
-    type: "external",
-    position: { x: 1030, y: 430 },
-    data: { label: "Kuli API" },
-  },
-  {
     id: "mixpanel",
     type: "external",
     position: { x: 1160, y: 430 },
@@ -443,14 +437,6 @@ const initialEdges: Edge[] = [
     source: "supabase",
     sourceHandle: "s-c",
     target: "telegram",
-    type: "smoothstep",
-    style: { stroke: C.supabase, opacity: 0.6 },
-  },
-  {
-    id: "e-supa-kuli",
-    source: "supabase",
-    sourceHandle: "s-r",
-    target: "kuli",
     type: "smoothstep",
     style: { stroke: C.supabase, opacity: 0.6 },
   },
