@@ -957,11 +957,11 @@ export const en = {
       title: "9. Data collected by the website",
       publicTitle: "Public website",
       zaraz:
-        "The public website uses <b>Cloudflare Zaraz</b> to analyze page views and certain events, including opening the catalog, viewing a localization page and using search.",
+        "The public website uses <b>Cloudflare Zaraz</b> to analyze page views and certain events, including opening the catalog, viewing a localization page, using search and downloading LBK Launcher.",
       google:
-        "The public website also uses <b>Google Analytics 4</b> and <b>Google Ads</b> through the Google tag. Google receives the addresses of the pages you view and your actions on them, the referral source, device and browser information, and your IP address, from which an approximate location is derived. Google Analytics helps us understand how the website is used, and Google Ads shows whether LBK advertising brings visitors. Depending on the advertising account settings, Google may use your visit to show you LBK ads elsewhere.",
+        "Zaraz passes this data to <b>Google Analytics 4</b> and <b>Google Ads</b>. Google receives the addresses of the pages you view and your actions on them, the referral source, device and browser information, and your IP address, from which an approximate location is derived. Google Analytics helps us understand how the website is used, and Google Ads shows whether LBK advertising brings visitors. Depending on the advertising account settings, Google may use your visit to show you LBK ads elsewhere.",
       googleUse:
-        "Google services store cookies in your browser for this. You can block or delete them in your browser settings, and the website will still work. Google explains how it processes such data on its page about <google>information from partner sites</google>.",
+        "Zaraz and Google services store cookies in your browser for this. You can block or delete them in your browser settings, and the website will still work. Google explains how it processes such data on its page about <google>information from partner sites</google>.",
       failedSearch:
         "Searches with no results on the website store the query text with a random identifier generated in browser storage. This identifier is not linked to your device or identity.",
       videoTitle: "Embedded video",

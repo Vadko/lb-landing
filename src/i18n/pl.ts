@@ -989,11 +989,11 @@ export const pl = {
       title: "9. Co zbiera strona",
       publicTitle: "Publiczna część strony",
       zaraz:
-        "Publiczna strona korzysta z <b>Cloudflare Zaraz</b> do analityki wyświetleń i wybranych zdarzeń, w tym otwarcia katalogu, strony lokalizacji i korzystania z wyszukiwarki.",
+        "Publiczna strona korzysta z <b>Cloudflare Zaraz</b> do analityki wyświetleń i wybranych zdarzeń, w tym otwarcia katalogu, strony lokalizacji, korzystania z wyszukiwarki i pobrania LBK Launcher.",
       google:
-        "Publiczna strona korzysta też z usług <b>Google Analytics 4</b> i <b>Google Ads</b> za pośrednictwem tagu Google. Google otrzymuje adresy wyświetlanych stron i wykonywane na nich działania, źródło wejścia, informacje o urządzeniu i przeglądarce oraz adres IP, na podstawie którego określa przybliżoną lokalizację. Google Analytics pomaga nam zrozumieć, jak używana jest strona, a Google Ads — czy reklamy LBK przyciągają odwiedzających. Zależnie od ustawień konta reklamowego Google może wykorzystać Twoją wizytę, aby wyświetlać Ci reklamy LBK w innych miejscach.",
+        "Za pośrednictwem Zaraz dane te trafiają do <b>Google Analytics 4</b> i <b>Google Ads</b>. Google otrzymuje adresy wyświetlanych stron i wykonywane na nich działania, źródło wejścia, informacje o urządzeniu i przeglądarce oraz adres IP, na podstawie którego określa przybliżoną lokalizację. Google Analytics pomaga nam zrozumieć, jak używana jest strona, a Google Ads — czy reklamy LBK przyciągają odwiedzających. Zależnie od ustawień konta reklamowego Google może wykorzystać Twoją wizytę, aby wyświetlać Ci reklamy LBK w innych miejscach.",
       googleUse:
-        "Usługi Google zapisują w tym celu pliki cookie w przeglądarce. Możesz je zablokować lub usunąć w ustawieniach przeglądarki — strona będzie działać także bez nich. Sposób przetwarzania takich danych Google opisuje na stronie o <google>informacjach z witryn partnerów</google>.",
+        "Zaraz i usługi Google zapisują w tym celu pliki cookie w przeglądarce. Możesz je zablokować lub usunąć w ustawieniach przeglądarki — strona będzie działać także bez nich. Sposób przetwarzania takich danych Google opisuje na stronie o <google>informacjach z witryn partnerów</google>.",
       failedSearch:
         "Wyszukiwanie bez wyników na stronie zapisuje tekst zapytania wraz z losowym identyfikatorem utworzonym w pamięci przeglądarki. Ten identyfikator nie jest powiązany z Twoim urządzeniem ani osobą.",
       videoTitle: "Osadzone wideo",

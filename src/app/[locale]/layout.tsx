@@ -4,7 +4,6 @@ import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import "@/app/globals.css";
 import { outfit } from "@/app/fonts";
-import { GoogleTag } from "@/components/analytics/GoogleTag";
 import { ClientUtilities } from "@/components/layout/ClientUtilities";
 import { Footer } from "@/components/layout/Footer";
 import { IframeResizeMessenger } from "@/components/layout/IframeResizeMessenger";
@@ -134,7 +133,6 @@ export default async function RootLayout({
           referrerPolicy="origin"
           strategy="afterInteractive"
         />
-        <GoogleTag />
         <NextIntlClientProvider>
           <ClientUtilities />
           <Navbar />
