@@ -790,7 +790,7 @@ export const en = {
     title: "Privacy policy",
     metaDescription:
       "What data the LBK Launcher website and app collect, why they collect it, who receives it and how you can manage it.",
-    lastUpdated: "9 November 2026",
+    lastUpdated: "19 December 2026",
     intro: {
       service:
         "LBK Launcher is a service for finding, installing and updating Ukrainian localizations.",
@@ -851,7 +851,7 @@ export const en = {
       publicBody:
         "Aggregated figures may be used in public statistics, promotional materials and partner presentations without MachineID or other identifiers of individual installations.",
       noTracking:
-        "The app and website do not use advertising networks, tracking pixels, session recording or device/browser fingerprinting for tracking. We do not sell personal data or share it with data brokers.",
+        "The app does not use advertising networks or tracking pixels. The public website uses the Google services described in section 9 for analytics and advertising measurement. Neither the app nor the website records on-screen activity or uses device/browser fingerprinting for tracking. We do not sell personal data or share it with data brokers.",
     },
     localOnly: {
       title: "3. Data processed only on your device",
@@ -957,7 +957,11 @@ export const en = {
       title: "9. Data collected by the website",
       publicTitle: "Public website",
       zaraz:
-        "The public website uses <b>Cloudflare Zaraz</b> to analyze page views and certain events, including opening the catalog, viewing a localization page and using search.",
+        "The public website uses <b>Cloudflare Zaraz</b> to analyze page views and certain events, including opening the catalog, viewing a localization page, using search and downloading LBK Launcher.",
+      google:
+        "Zaraz passes this data to <b>Google Analytics 4</b> and <b>Google Ads</b>. Google receives the addresses of the pages you view and your actions on them, the referral source, device and browser information, and your IP address, from which an approximate location is derived. Google Analytics helps us understand how the website is used, and Google Ads shows whether LBK advertising brings visitors. Depending on the advertising account settings, Google may use your visit to show you LBK ads elsewhere.",
+      googleUse:
+        "Zaraz and Google services store cookies in your browser for this. You can block or delete them in your browser settings, and the website will still work. Google explains how it processes such data on its page about <google>information from partner sites</google>.",
       failedSearch:
         "Searches with no results on the website store the query text with a random identifier generated in browser storage. This identifier is not linked to your device or identity.",
       videoTitle: "Embedded video",
@@ -1001,6 +1005,7 @@ export const en = {
         diagnostics: "Automatic diagnostics",
         feedback: "Feedback, screenshots and logs",
         account: "Account operation",
+        website: "Website analytics and advertising measurement",
       },
       categories: {
         essential: "Essential LBK functions",
@@ -1008,6 +1013,7 @@ export const en = {
         develop: "“Help Ukrainian localizations grow”",
         diagnostics: "“Diagnostics and error reports”",
         userAction: "Explicit user action",
+        website: "Public website",
         account: "Essential account functions",
       },
       bases: {
@@ -1041,7 +1047,10 @@ export const en = {
         zaraz: "<b>Cloudflare Zaraz</b> — public website analytics;",
         turnstile:
           "<b>Cloudflare Turnstile</b> — bot protection on admin panel forms and when publishing reviews in the app (<turnstile>Turnstile Privacy Addendum</turnstile>);",
-        googleAnalytics: "<b>Google Analytics</b> — dashboard analytics;",
+        googleAnalytics:
+          "<b>Google Analytics</b> — public website and dashboard analytics;",
+        googleAds:
+          "<b>Google Ads</b> — measuring the effectiveness of LBK advertising;",
         amazonSes:
           "<b>Amazon SES</b> — delivery of account emails and service notifications, sent through useSend hosted on LBK's own servers;",
         youtube: "<b>YouTube / Google</b> — embedded videos;",

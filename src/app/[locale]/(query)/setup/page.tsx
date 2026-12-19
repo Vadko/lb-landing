@@ -13,6 +13,7 @@ import { faGamepad } from "@fortawesome/free-solid-svg-icons/faGamepad";
 import { faStar } from "@fortawesome/free-solid-svg-icons/faStar";
 import { type Messages, useTranslations } from "next-intl";
 import { type ReactNode, useState, useSyncExternalStore } from "react";
+import { DownloadLink } from "@/components/setup/DownloadLink";
 import { Windows7Note } from "@/components/setup/Windows7Note";
 import { CopyButton } from "@/components/ui/CopyButton";
 import { SvgIcon } from "@/components/ui/SvgIcon";
@@ -169,9 +170,9 @@ function WindowsInstructions({
         <ul className="setup-files">
           <li>
             {setupUrl ? (
-              <a href={setupUrl} className="setup-link">
+              <DownloadLink href={setupUrl} className="setup-link">
                 <code>LBK-Launcher-win-Setup.exe</code>
-              </a>
+              </DownloadLink>
             ) : (
               <code>LBK-Launcher-win-Setup.exe</code>
             )}{" "}
@@ -180,9 +181,9 @@ function WindowsInstructions({
           </li>
           <li>
             {portableUrl ? (
-              <a href={portableUrl} className="setup-link">
+              <DownloadLink href={portableUrl} className="setup-link">
                 <code>LBK-Launcher-win-Portable.exe</code>
-              </a>
+              </DownloadLink>
             ) : (
               <code>LBK-Launcher-win-Portable.exe</code>
             )}{" "}
@@ -228,9 +229,9 @@ function MacOSInstructions({
         <ul className="setup-files">
           <li>
             {armUrl ? (
-              <a href={armUrl} className="setup-link">
+              <DownloadLink href={armUrl} className="setup-link">
                 <code>LBK-Launcher-{version ?? "*"}-arm64.dmg</code>
-              </a>
+              </DownloadLink>
             ) : (
               <code>LBK-Launcher-*-arm64.dmg</code>
             )}{" "}
@@ -238,9 +239,9 @@ function MacOSInstructions({
           </li>
           <li>
             {x64Url ? (
-              <a href={x64Url} className="setup-link">
+              <DownloadLink href={x64Url} className="setup-link">
                 <code>LBK-Launcher-{version ?? "*"}-x64.dmg</code>
-              </a>
+              </DownloadLink>
             ) : (
               <code>LBK-Launcher-*-x64.dmg</code>
             )}{" "}
@@ -266,9 +267,9 @@ function LinuxInstructions({ appImageUrl }: { appImageUrl: string | null }) {
   const flatpakrefUrl =
     "https://flatpak.lbklauncher.com/com.lbk.launcher.flatpakref";
   const flatpakLink = (chunks: ReactNode) => (
-    <a href={flatpakrefUrl} className="setup-link">
+    <DownloadLink href={flatpakrefUrl} className="setup-link">
       {chunks}
-    </a>
+    </DownloadLink>
   );
 
   return (
@@ -285,9 +286,9 @@ function LinuxInstructions({ appImageUrl }: { appImageUrl: string | null }) {
           <li>{t.rich("linux.aurFile", { b: strong })}</li>
           <li>
             {appImageUrl ? (
-              <a href={appImageUrl} className="setup-link">
+              <DownloadLink href={appImageUrl} className="setup-link">
                 <code>LBK-Launcher-linux.AppImage</code>
-              </a>
+              </DownloadLink>
             ) : (
               <code>LBK-Launcher-linux.AppImage</code>
             )}{" "}
@@ -374,9 +375,9 @@ function SteamDeckInstructions() {
   const flatpakrefUrl =
     "https://flatpak.lbklauncher.com/com.lbk.launcher.flatpakref";
   const flatpakLink = (chunks: ReactNode) => (
-    <a href={flatpakrefUrl} className="setup-link">
+    <DownloadLink href={flatpakrefUrl} className="setup-link">
       {chunks}
-    </a>
+    </DownloadLink>
   );
 
   return (
@@ -553,10 +554,10 @@ function ReleaseFilesBlock({
                 <span className="release-file-platform">{f.platform}</span>
               </div>
               {f.url ? (
-                <a href={f.url} className="release-file-name">
+                <DownloadLink href={f.url} className="release-file-name">
                   <code>{f.name}</code>
                   <SvgIcon icon={faDownload} />
-                </a>
+                </DownloadLink>
               ) : (
                 <span className="release-file-name no-link">
                   <code>{f.name}</code>

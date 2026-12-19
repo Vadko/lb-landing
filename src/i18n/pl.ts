@@ -816,7 +816,7 @@ export const pl = {
     title: "Polityka prywatności",
     metaDescription:
       "Jakie dane zbierają strona i aplikacja LBK Launcher, w jakim celu, komu są przekazywane i jak nimi zarządzać.",
-    lastUpdated: "9 listopada 2026",
+    lastUpdated: "19 grudnia 2026",
     intro: {
       service:
         "LBK Launcher to usługa do wyszukiwania, instalowania i aktualizowania ukraińskich lokalizacji.",
@@ -879,7 +879,7 @@ export const pl = {
       publicBody:
         "Zagregowane wskaźniki mogą być wykorzystywane w publicznych statystykach, materiałach promocyjnych i prezentacjach partnerskich bez MachineID i innych identyfikatorów poszczególnych instalacji.",
       noTracking:
-        "Aplikacja i strona nie korzystają z sieci reklamowych, pikseli śledzących, nagrywania działań na ekranie ani cyfrowych odcisków urządzenia lub przeglądarki do śledzenia. Nie sprzedajemy danych osobowych i nie przekazujemy ich firmom zajmującym się zbieraniem i sprzedażą takich danych.",
+        "Aplikacja nie korzysta z sieci reklamowych ani pikseli śledzących. Publiczna strona korzysta z opisanych w punkcie 9 usług Google do analityki i pomiaru reklam. Ani aplikacja, ani strona nie nagrywają działań na ekranie i nie używają cyfrowych odcisków urządzenia lub przeglądarki do śledzenia. Nie sprzedajemy danych osobowych i nie przekazujemy ich firmom zajmującym się zbieraniem i sprzedażą takich danych.",
     },
     localOnly: {
       title: "3. Co aplikacja przetwarza wyłącznie lokalnie",
@@ -989,7 +989,11 @@ export const pl = {
       title: "9. Co zbiera strona",
       publicTitle: "Publiczna część strony",
       zaraz:
-        "Publiczna strona korzysta z <b>Cloudflare Zaraz</b> do analityki wyświetleń i wybranych zdarzeń, w tym otwarcia katalogu, strony lokalizacji i korzystania z wyszukiwarki.",
+        "Publiczna strona korzysta z <b>Cloudflare Zaraz</b> do analityki wyświetleń i wybranych zdarzeń, w tym otwarcia katalogu, strony lokalizacji, korzystania z wyszukiwarki i pobrania LBK Launcher.",
+      google:
+        "Za pośrednictwem Zaraz dane te trafiają do <b>Google Analytics 4</b> i <b>Google Ads</b>. Google otrzymuje adresy wyświetlanych stron i wykonywane na nich działania, źródło wejścia, informacje o urządzeniu i przeglądarce oraz adres IP, na podstawie którego określa przybliżoną lokalizację. Google Analytics pomaga nam zrozumieć, jak używana jest strona, a Google Ads — czy reklamy LBK przyciągają odwiedzających. Zależnie od ustawień konta reklamowego Google może wykorzystać Twoją wizytę, aby wyświetlać Ci reklamy LBK w innych miejscach.",
+      googleUse:
+        "Zaraz i usługi Google zapisują w tym celu pliki cookie w przeglądarce. Możesz je zablokować lub usunąć w ustawieniach przeglądarki — strona będzie działać także bez nich. Sposób przetwarzania takich danych Google opisuje na stronie o <google>informacjach z witryn partnerów</google>.",
       failedSearch:
         "Wyszukiwanie bez wyników na stronie zapisuje tekst zapytania wraz z losowym identyfikatorem utworzonym w pamięci przeglądarki. Ten identyfikator nie jest powiązany z Twoim urządzeniem ani osobą.",
       videoTitle: "Osadzone wideo",
@@ -1033,6 +1037,7 @@ export const pl = {
         diagnostics: "Automatyczna diagnostyka",
         feedback: "Opinie, zrzuty ekranu, dzienniki",
         account: "Działanie konta",
+        website: "Analityka strony i pomiar skuteczności reklam",
       },
       categories: {
         essential: "Niezbędne funkcje LBK",
@@ -1040,6 +1045,7 @@ export const pl = {
         develop: "„Pomaganie w rozwoju ukraińskich lokalizacji”",
         diagnostics: "„Diagnostyka i raporty o błędach”",
         userAction: "Oddzielne działanie użytkownika",
+        website: "Publiczna strona",
         account: "Niezbędne funkcje konta",
       },
       bases: {
@@ -1074,7 +1080,8 @@ export const pl = {
         turnstile:
           "<b>Cloudflare Turnstile</b> — ochrona przed botami w formularzach panelu administracyjnego i podczas publikowania opinii w aplikacji (<turnstile>Turnstile Privacy Addendum</turnstile>);",
         googleAnalytics:
-          "<b>Google Analytics</b> — analityka panelu administracyjnego;",
+          "<b>Google Analytics</b> — analityka strony publicznej i panelu administracyjnego;",
+        googleAds: "<b>Google Ads</b> — pomiar skuteczności reklam LBK;",
         amazonSes:
           "<b>Amazon SES</b> — dostarczanie wiadomości dla kont/powiadomień roboczych; wiadomości wysyła useSend, wdrożony na własnych serwerach LBK;",
         youtube: "<b>YouTube / Google</b> — osadzone wideo;",
