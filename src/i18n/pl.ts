@@ -1489,7 +1489,7 @@ export const pl = {
     title: "Zasady korzystania dla tłumaczy",
     description:
       "Warunki publikowania tłumaczeń w LBK Launcher. Zasady dla zespołów i autorów ukrainizatorów gier.",
-    lastUpdated: "17 grudnia 2026",
+    lastUpdated: "19 grudnia 2026",
     intro:
       "Witamy w społeczności! Ten dokument reguluje relacje między Tobą (tłumaczem) a zespołami <b>GameGlobe Localization</b> i <b>Little Bit</b> (dalej — <b>LBK Team</b>). Naszym celem jest zapewnianie graczom wysokiej jakości treści i dbanie o przejrzystość w tworzeniu lokalizacji.",
     rights: {
@@ -1499,6 +1499,10 @@ export const pl = {
         "<b>Uzupełnianie produktu: </b> LBK Team ma prawo uzupełniać Twoje tłumaczenie (osiągnięciami, teksturami, dubbingiem itp.), aby zapewnić spójne wrażenia z gry, wyłącznie po pisemnym uzgodnieniu ze wszystkimi autorami tłumaczenia. Bez takiej zgody lokalizacji się nie uzupełnia.",
       distribution:
         "<b>Rozpowszechnianie: </b> mamy prawo umieszczać linki do Twojej pracy na zasobach partnerskich (np. <b>pcgamingwiki</b>) w celu popularyzacji ukraińskiej lokalizacji.",
+      publicApi:
+        "<b>Dostęp przez API: </b> informacje o opublikowanych tłumaczeniach (tytuł gry, zespół tłumaczy, wersja, status, postęp i linki do sklepów) są dostępne przez nasze API i mogą być wykorzystywane przez serwisy zewnętrzne. Nie udostępniamy plików tłumaczeń przez API.",
+      publicApiOptOut:
+        "Więcej o API można dowiedzieć się z <docs>dokumentacji</docs>. Jeśli nie chcesz, aby informacje o Twoich tłumaczeniach były dostępne przez API, skontaktuj się z <support>pomocą techniczną</support>.",
       authorship:
         "<b>Autorstwo i linki: </b> w interfejsie zostanie wyświetlona nazwa Twojego zespołu lub imię autora oraz linki do mediów społecznościowych, które podałeś w panelu administracyjnym.",
       statuses:

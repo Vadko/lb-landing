@@ -42,6 +42,17 @@ export default async function TermsTranslatorsPage() {
         <ul>
           <li>{t.rich("rights.extension", { b })}</li>
           <li>{t.rich("rights.distribution", { b })}</li>
+          <li>
+            {t.rich("rights.publicApi", { b })}
+            <p>
+              {t.rich("rights.publicApiOptOut", {
+                docs: (chunks) => (
+                  <a href="https://admin.lbklauncher.com/api-docs">{chunks}</a>
+                ),
+                support: (chunks) => <a href={BOT_URL}>{chunks}</a>,
+              })}
+            </p>
+          </li>
           <li>{t.rich("rights.authorship", { b })}</li>
           <li>
             {t.rich("rights.statuses", { b })}

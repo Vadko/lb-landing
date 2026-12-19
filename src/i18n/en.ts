@@ -1449,7 +1449,7 @@ export const en = {
     title: "Terms of use for translators",
     description:
       "Terms for publishing translations in LBK Launcher. Rules for teams and creators of Ukrainian game language patches.",
-    lastUpdated: "17 December 2026",
+    lastUpdated: "19 December 2026",
     intro:
       "Welcome to the community! This document governs the relationship between you (the translator) and the <b>GameGlobe Localization</b> and <b>Little Bit</b> teams (collectively, <b>LBK Team</b>). Our goal is to provide players with quality content and support transparency in localization development.",
     rights: {
@@ -1459,6 +1459,10 @@ export const en = {
         "<b>Product additions: </b> LBK Team may supplement your translation with achievements, textures, voice-over or other content to provide a cohesive gaming experience, but only with prior written approval from all translation authors. No additions will be made without that permission.",
       distribution:
         "<b>Distribution: </b> We may share links to your work on affiliated resources (such as <b>pcgamingwiki</b>) to promote Ukrainian localization.",
+      publicApi:
+        "<b>Access through the API: </b> Information about published translations (game title, translation team, version, status, progress and store links) is available through our API and may be used by third-party services. We do not provide access to translation files through the API.",
+      publicApiOptOut:
+        "You can learn more about the API in the <docs>documentation</docs>. If you do not want information about your translations to be available through the API, contact <support>support</support>.",
       authorship:
         "<b>Credit and links: </b> The interface will display your team name or author name and the social media links you provided in the dashboard.",
       statuses:
