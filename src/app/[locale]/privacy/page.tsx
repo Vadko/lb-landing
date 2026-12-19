@@ -43,6 +43,7 @@ const LEGAL_BASIS_ROWS = [
   },
   { purpose: "feedback", category: "userAction", basis: "consent" },
   { purpose: "account", category: "account", basis: "requestOrTerms" },
+  { purpose: "website", category: "website", basis: "legitimateInterest" },
 ] as const;
 
 const b = (chunks: ReactNode) => <strong>{chunks}</strong>;
@@ -62,6 +63,16 @@ const bot = (chunks: ReactNode) => (
 const turnstile = (chunks: ReactNode) => (
   <a
     href="https://www.cloudflare.com/turnstile-privacy-policy/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    {chunks}
+  </a>
+);
+
+const google = (chunks: ReactNode) => (
+  <a
+    href="https://policies.google.com/technologies/partner-sites"
     target="_blank"
     rel="noopener noreferrer"
   >
@@ -216,6 +227,8 @@ export default async function PrivacyPage() {
         <h2>{t("website.title")}</h2>
         <h3>{t("website.publicTitle")}</h3>
         <p>{t.rich("website.zaraz", { b })}</p>
+        <p>{t.rich("website.google", { b })}</p>
+        <p>{t.rich("website.googleUse", { google })}</p>
         <p>{t("website.failedSearch")}</p>
         <h3>{t("website.videoTitle")}</h3>
         <p>{t("website.videoBody")}</p>
@@ -279,6 +292,7 @@ export default async function PrivacyPage() {
           <li>{t.rich("recipients.external.zaraz", { b })}</li>
           <li>{t.rich("recipients.external.turnstile", { b, turnstile })}</li>
           <li>{t.rich("recipients.external.googleAnalytics", { b })}</li>
+          <li>{t.rich("recipients.external.googleAds", { b })}</li>
           <li>{t.rich("recipients.external.amazonSes", { b })}</li>
           <li>{t.rich("recipients.external.youtube", { b })}</li>
           <li>{t.rich("recipients.external.steam", { b })}</li>
