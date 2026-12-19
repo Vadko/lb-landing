@@ -23,6 +23,7 @@ const nextConfig: NextConfig = {
     // A .next/cache restored between deploys made Turbopack ship a stale CSS chunk alongside fresh JS.
     turbopackFileSystemCacheForBuild: false,
     inlineCss: true,
+    imgOptSafeMode: true,
     optimizePackageImports: [
       "@fortawesome/free-solid-svg-icons",
       "@fortawesome/free-brands-svg-icons",
