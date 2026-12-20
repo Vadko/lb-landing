@@ -4,6 +4,7 @@ import "./globals.css";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { StatusPage } from "@/components/StatusPage";
+import { FESTIVE } from "@/lib/festive";
 import { outfit } from "./fonts";
 
 // The locale comes from a request header, so every 404 renders per request instead of from one prerendered uk page
@@ -25,7 +26,10 @@ export default async function GlobalNotFound() {
         <meta name="robots" content="noindex" />
         <link rel="icon" href="/assets/favicon.ico" />
       </head>
-      <body className="antialiased main-bg" suppressHydrationWarning>
+      <body
+        className={`antialiased main-bg${FESTIVE ? " main-bg--winter" : ""}`}
+        suppressHydrationWarning
+      >
         <NextIntlClientProvider>
           <Navbar />
           <main className="relative z-10 header-padding">

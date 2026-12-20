@@ -79,6 +79,16 @@ html[data-page-only] .header-padding {
   }
 }
 
+.main-bg--winter {
+  background-image: url("/assets/main-bg-winter.webp");
+}
+
+@media screen and (max-width: 768px) {
+  .main-bg--winter {
+    background-image: url("/assets/main-bg-winter-mobile.webp");
+  }
+}
+
 body.is-game-detail {
   background-image: none;
 }
