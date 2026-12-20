@@ -748,6 +748,8 @@ export const uk = {
     features: "Функції",
     collaboration: "Співпраця",
     donaters: "Топ донатерів",
+    snowOn: "Увімкнути сніг",
+    snowOff: "Вимкнути сніг",
   },
   openLauncher: {
     metaTitle: "Відкрити {game} в LBK Launcher",

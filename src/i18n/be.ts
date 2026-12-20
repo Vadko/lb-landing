@@ -734,6 +734,8 @@ export const be = {
     features: "Магчымасці",
     collaboration: "Супрацоўніцтва",
     donaters: "Найлепшыя фундатары",
+    snowOn: "Уключыць снег",
+    snowOff: "Выключыць снег",
   },
   openLauncher: {
     metaTitle: "Адкрыць {game} у LBK Launcher",

@@ -1,6 +1,7 @@
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import "./globals.css";
+import { Snowfall } from "@/components/festive/Snowfall";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { StatusPage } from "@/components/StatusPage";
@@ -31,6 +32,7 @@ export default async function GlobalNotFound() {
         suppressHydrationWarning
       >
         <NextIntlClientProvider>
+          {FESTIVE && <Snowfall />}
           <Navbar />
           <main className="relative z-10 header-padding">
             <StatusPage code="404" title={t("title")} text={t("text")} />

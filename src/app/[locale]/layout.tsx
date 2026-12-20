@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import "@/app/globals.css";
 import { outfit } from "@/app/fonts";
+import { Snowfall } from "@/components/festive/Snowfall";
 import { ClientUtilities } from "@/components/layout/ClientUtilities";
 import { Footer } from "@/components/layout/Footer";
 import { IframeResizeMessenger } from "@/components/layout/IframeResizeMessenger";
@@ -139,6 +140,7 @@ export default async function RootLayout({
         />
         <NextIntlClientProvider>
           <ClientUtilities />
+          {FESTIVE && <Snowfall />}
           <Navbar />
           <main className="relative z-10 header-padding">{children}</main>
           <Footer />
