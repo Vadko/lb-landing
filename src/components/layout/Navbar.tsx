@@ -8,9 +8,11 @@ import { faBars } from "@fortawesome/free-solid-svg-icons/faBars";
 import { faXmark } from "@fortawesome/free-solid-svg-icons/faXmark";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
+import { SnowToggle } from "@/components/festive/SnowToggle";
 import { SvgIcon } from "@/components/ui/SvgIcon";
 import { Link, usePathname } from "@/i18n/navigation";
 import { trackViewGamesCatalog } from "@/lib/analytics";
+import { FESTIVE } from "@/lib/festive";
 import { NavbarLogo } from "../icons/NavbarLogo";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 
@@ -153,6 +155,7 @@ export function Navbar() {
 
           <div className="nav-socials">
             <LanguageSwitcher placement="down" />
+            {FESTIVE && <SnowToggle className="nav-socials__button" />}
             {navbarSocials.map((social) => (
               <a
                 key={social.name}
@@ -225,6 +228,7 @@ export function Navbar() {
           </ul>
           <div className="mobile-nav-menu__socials">
             <LanguageSwitcher placement="up" onChange={closeMobileMenu} />
+            {FESTIVE && <SnowToggle className="mobile-nav-menu__social" />}
             {navbarSocials.map((social) => (
               <a
                 key={social.name}

@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import "@/app/globals.css";
 import { outfit } from "@/app/fonts";
+import { Snowfall } from "@/components/festive/Snowfall";
 import { ClientUtilities } from "@/components/layout/ClientUtilities";
 import { Footer } from "@/components/layout/Footer";
 import { IframeResizeMessenger } from "@/components/layout/IframeResizeMessenger";
@@ -11,6 +12,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { PageOnlyScript } from "@/components/layout/PageOnlyScript";
 import { type LocaleParams, resolveLocale } from "@/i18n/resolve-locale";
 import { routing } from "@/i18n/routing";
+import { FESTIVE } from "@/lib/festive";
 import { getGamesCount } from "@/lib/games-count";
 import { localizedUrl, openGraphLocale } from "@/lib/localizedAlternates";
 
@@ -125,7 +127,10 @@ export default async function RootLayout({
           }}
         />
       </head>
-      <body className="antialiased main-bg" suppressHydrationWarning>
+      <body
+        className={`antialiased main-bg${FESTIVE ? " main-bg--winter" : ""}`}
+        suppressHydrationWarning
+      >
         {/* Cloudflare Zaraz — executable JS, so loaded via next/script (auto-inject
             is off). Unlike JSON-LD above, which is data and stays a native tag. */}
         <Script
@@ -135,6 +140,7 @@ export default async function RootLayout({
         />
         <NextIntlClientProvider>
           <ClientUtilities />
+          {FESTIVE && <Snowfall />}
           <Navbar />
           <main className="relative z-10 header-padding">{children}</main>
           <Footer />

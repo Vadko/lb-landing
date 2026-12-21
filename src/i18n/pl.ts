@@ -757,6 +757,8 @@ export const pl = {
     features: "Funkcje",
     collaboration: "Współpraca",
     donaters: "Najlepsi darczyńcy",
+    snowOn: "Włącz śnieg",
+    snowOff: "Wyłącz śnieg",
   },
   openLauncher: {
     metaTitle: "Otwórz {game} w LBK Launcher",
