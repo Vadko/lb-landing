@@ -1,7 +1,13 @@
 const STORAGE_KEY = "lbk-snow";
 const CHANGE_EVENT = "lbk-snow-change";
 
+// Keeps the choice for this page when storage is blocked, so the toggle still works.
+let unsavedChoice: boolean | null = null;
+
 export function isSnowEnabled(): boolean {
+  if (unsavedChoice !== null) {
+    return unsavedChoice;
+  }
   try {
     return localStorage.getItem(STORAGE_KEY) !== "off";
   } catch {
@@ -16,8 +22,9 @@ export function setSnowEnabled(enabled: boolean): void {
     } else {
       localStorage.setItem(STORAGE_KEY, "off");
     }
+    unsavedChoice = null;
   } catch {
-    return;
+    unsavedChoice = enabled;
   }
   window.dispatchEvent(new Event(CHANGE_EVENT));
 }

@@ -2105,6 +2105,12 @@ body.is-maintenance .header-padding {
   }
 }
 
+@media (min-width: 769px) and (max-width: 1140px) {
+  .nav-links {
+    gap: 1.25rem;
+  }
+}
+
 /* ========================================
    GAMES PAGES STYLES
    ======================================== */
