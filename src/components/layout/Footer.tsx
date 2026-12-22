@@ -17,6 +17,8 @@ export async function Footer() {
           <div className="footer-section">
             <h4>LBK Launcher</h4>
             <p>{t("tagline")}</p>
+            {/* Proves to Admitad that we own the launcher; removable once it is verified */}
+            <p>Admitad: 6489</p>
           </div>
 
           <div className="footer-section">
