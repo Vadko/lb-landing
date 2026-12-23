@@ -97,11 +97,6 @@ export default async function RootLayout({
       data-scroll-behavior="smooth"
     >
       <head>
-        {/* Proves to Admitad (Mitgo) that we own the site */}
-        <meta
-          name="mitgo-verification"
-          content="c2729c5e-ee33-4ad0-aa50-85127b0ed483"
-        />
         <PageOnlyScript />
         <script
           type="application/ld+json"
