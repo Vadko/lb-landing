@@ -37,6 +37,14 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  redirects: async () => [
+    {
+      // RevIQ keeps the list of sellers allowed to sell our ads; ad crawlers follow this 302
+      source: "/ads.txt",
+      destination: "https://rev.iq/lbklauncher.com/ads.txt",
+      statusCode: 302,
+    },
+  ],
 };
 
 export default withSentryConfig(withNextIntl(nextConfig), {
