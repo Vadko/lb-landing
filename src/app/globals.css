@@ -1216,6 +1216,7 @@ body.mobile-menu-open {
 
 .hover-card--big {
   padding: 40px 60px;
+  container-type: inline-size;
 }
 
 @property --gradient-angle {
@@ -1306,7 +1307,7 @@ body.mobile-menu-open {
 }
 
 .hover-card__number {
-  font-size: 4rem;
+  font-size: min(4rem, 22cqi);
   font-weight: 900;
   background: linear-gradient(135deg, var(--color-main), var(--color-accent));
   -webkit-background-clip: text;
@@ -2106,6 +2107,10 @@ body.is-maintenance .header-padding {
 }
 
 @media (min-width: 769px) and (max-width: 1140px) {
+  .hover-card--big {
+    padding: 40px 28px;
+  }
+
   .hero-wrapper {
     gap: 32px;
   }
