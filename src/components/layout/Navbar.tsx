@@ -84,7 +84,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth > 769) {
+      if (window.innerWidth > 1140) {
         setIsMobileMenuOpen(false);
       }
       if (navbarRef.current) {
