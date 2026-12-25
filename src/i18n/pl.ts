@@ -266,6 +266,7 @@ export const pl = {
     collaboration: "Współpraca",
     guides: "Poradniki i narzędzia",
     techStack: "Stos technologiczny",
+    stats: "Statystyki",
     community: "Społeczność",
     partners: "Partnerzy",
     legal: "Informacje prawne",
@@ -709,6 +710,7 @@ export const pl = {
   },
   landingStats: {
     title: "Wybierają nas tysiące",
+    more: "Wszystkie statystyki",
     downloads: {
       title: "Pobrań",
       description: "Ile tłumaczeń pobrano w całym czasie",
@@ -728,6 +730,97 @@ export const pl = {
     dau: {
       title: "DAU",
       description: "Dzienni aktywni użytkownicy",
+    },
+  },
+  stats: {
+    title: "LBK Launcher w liczbach",
+    description:
+      "Ilu graczy korzysta z launchera, jakie tłumaczenia pobierają i jak rośnie katalog.",
+    totals: {
+      downloads: {
+        title:
+          "{count, plural, one {Pobranie} few {Pobrania} many {Pobrań} other {Pobrania}}",
+        description: "Wszystkie pobrania tłumaczeń, także ponowne",
+      },
+      players: {
+        title:
+          "{count, plural, one {Gracz} few {Gracze} many {Graczy} other {Gracze}}",
+        description: "Uruchomili launcher lub pobrali tłumaczenie",
+      },
+      hours: {
+        title:
+          "{count, plural, one {Godzina} few {Godziny} many {Godzin} other {Godziny}}",
+        description: "Rozegrano w grach z tłumaczeniami",
+      },
+      games: {
+        title: "{count, plural, one {Gra} few {Gry} many {Gier} other {Gry}}",
+        description: "Ujęte w katalogu",
+      },
+      translations: {
+        title:
+          "{count, plural, one {Tłumaczenie} few {Tłumaczenia} many {Tłumaczeń} other {Tłumaczenia}}",
+        description: "Gotowe, w trakcie prac i planowane",
+      },
+      creators: {
+        title:
+          "{count, plural, one {Twórca} few {Twórcy} many {Twórców} other {Twórcy}}",
+        description: "Konta tłumaczy i zespołu launchera",
+      },
+    },
+    activity: {
+      title: "Aktywność w poszczególnych miesiącach",
+      description:
+        "Ilu graczy uruchomiło launcher i ile tłumaczeń pobrano w każdym pełnym miesiącu.",
+      players: "Aktywni gracze",
+      downloads: "Pobrania tłumaczeń",
+    },
+    topGames: {
+      title: "Najpopularniejsze gry",
+      description:
+        "Pobrania ukraińskich tłumaczeń gry. Każdy komputer liczymy raz dla każdego tłumaczenia.",
+      game: "Gra",
+      allTime: "Cały okres",
+      last30Days: "Ostatnie 30 dni",
+    },
+    genres: {
+      title: "Ulubione gatunki",
+      description:
+        "Pobrania według wybranych tagów gatunkowych Steam. Jedna gra może mieć kilka tagów.",
+      action: "Akcja",
+      adventure: "Przygodowe",
+      rpg: "RPG",
+      horror: "Horror",
+      shooter: "Strzelanki",
+      strategy: "Strategie",
+      puzzle: "Logiczne",
+      survival: "Survival",
+      simulation: "Symulacje",
+      platformer: "Platformówki",
+    },
+    growth: {
+      title: "Jak rośnie katalog",
+      description:
+        "Liczba tłumaczeń na koniec każdego miesiąca, a dla bieżącego — na dziś.",
+    },
+    methodology: {
+      title: "Jak liczymy",
+      unique:
+        "W rankingach gier i gatunków każdy komputer liczymy raz dla każdego tłumaczenia, dlatego te liczby są mniejsze niż łączna liczba pobrań.",
+      historical:
+        "Pobrania i gracze za cały okres obejmują dane przeniesione ze starej wersji launchera. Nie da się odsiać spośród nich powtórzeń.",
+      deleted:
+        "Pobrania usuniętych tłumaczeń i czas gry z nimi nie są wliczone do żadnej z liczb na tej stronie.",
+      activePlayers:
+        "Aktywnych graczy liczymy według komputerów: każdy, na którym uruchomiono launcher, liczy się raz w miesiącu. Komputery z wyłączoną analityką produktową nie są uwzględnione na wykresie.",
+      monthlyDownloads:
+        "Na miesięcznym wykresie pobrań każdy komputer liczy się raz w miesiącu dla każdego tłumaczenia.",
+      activityMonths:
+        "Wykresy aktywności pokazują najwyżej 12 ostatnich pełnych miesięcy i nie sięgają dalej niż do lutego 2026 roku: wcześniej launcher nie zbierał kompletnych danych o uruchomieniach.",
+      growth:
+        "Wykres katalogu uwzględnia tłumaczenia dostępne obecnie, według daty ich dodania.",
+      adult:
+        "Ranking gier nie obejmuje gier dla dorosłych, ale pozostałe liczby je uwzględniają.",
+      updated: "Dane są aktualizowane mniej więcej raz na dobę.",
     },
   },
   languageSwitcher: {

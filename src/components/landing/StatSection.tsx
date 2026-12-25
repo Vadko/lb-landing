@@ -6,6 +6,7 @@ import { CardGridSection } from "@/components/ui/CardGridSection";
 import { HoverCard } from "@/components/ui/HoverCard";
 import { useCountUp } from "@/hooks/useCountUp";
 import { useLandingStats } from "@/hooks/useLandingStats";
+import { Link } from "@/i18n/navigation";
 
 function AnimatedNumber({
   value,
@@ -42,7 +43,17 @@ export function StatSection() {
   ];
 
   return (
-    <CardGridSection id="stats" title={t("title")} columns={3} centerText>
+    <CardGridSection
+      id="stats"
+      title={t("title")}
+      columns={3}
+      centerText
+      footer={
+        <Link href="/stats" className="btn glass-bg">
+          {t("more")}
+        </Link>
+      }
+    >
       {statsData.map((feature, index) => {
         const { Icon } = feature;
         return (

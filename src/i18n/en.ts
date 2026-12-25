@@ -253,6 +253,7 @@ export const en = {
     collaboration: "Partnerships",
     guides: "Guides and tools",
     techStack: "Technology stack",
+    stats: "Statistics",
     community: "Community",
     partners: "Partners",
     legal: "Legal",
@@ -686,6 +687,7 @@ export const en = {
   },
   landingStats: {
     title: "Chosen by thousands",
+    more: "All statistics",
     downloads: {
       title: "Downloads",
       description: "Translation downloads to date",
@@ -703,6 +705,92 @@ export const en = {
       description: "Our entire active player base",
     },
     dau: { title: "DAU", description: "Daily active users" },
+  },
+  stats: {
+    title: "LBK Launcher in numbers",
+    description:
+      "How many players use the launcher, which translations they download and how the catalog is growing.",
+    totals: {
+      downloads: {
+        title: "{count, plural, one {Download} other {Downloads}}",
+        description: "All translation downloads, including repeat ones",
+      },
+      players: {
+        title: "{count, plural, one {Player} other {Players}}",
+        description: "Opened the launcher or downloaded a translation",
+      },
+      hours: {
+        title: "{count, plural, one {Hour} other {Hours}}",
+        description: "Played in games with translations",
+      },
+      games: {
+        title: "{count, plural, one {Game} other {Games}}",
+        description: "Listed in the catalog",
+      },
+      translations: {
+        title: "{count, plural, one {Translation} other {Translations}}",
+        description: "Finished, in progress and planned",
+      },
+      creators: {
+        title: "{count, plural, one {Creator} other {Creators}}",
+        description: "Accounts of translators and the launcher team",
+      },
+    },
+    activity: {
+      title: "Monthly activity",
+      description:
+        "How many players opened the launcher and how many translations were downloaded in each full month.",
+      players: "Active players",
+      downloads: "Translation downloads",
+    },
+    topGames: {
+      title: "Most popular games",
+      description:
+        "Downloads of the game's Ukrainian translations. Each computer counts once per translation.",
+      game: "Game",
+      allTime: "All time",
+      last30Days: "Last 30 days",
+    },
+    genres: {
+      title: "Favorite genres",
+      description:
+        "Downloads by selected Steam genre tags. A game can have several tags.",
+      action: "Action",
+      adventure: "Adventure",
+      rpg: "RPG",
+      horror: "Horror",
+      shooter: "Shooter",
+      strategy: "Strategy",
+      puzzle: "Puzzle",
+      survival: "Survival",
+      simulation: "Simulation",
+      platformer: "Platformer",
+    },
+    growth: {
+      title: "How the catalog is growing",
+      description:
+        "The number of translations at the end of each month, and to date for the current one.",
+    },
+    methodology: {
+      title: "How we count",
+      unique:
+        "In the game and genre rankings, each computer counts once per translation, so these numbers are lower than the total downloads.",
+      historical:
+        "All-time downloads and players include data carried over from the old version of the launcher. Repeats in that data cannot be filtered out.",
+      deleted:
+        "Downloads of deleted translations and the time played with them are not included in any number on this page.",
+      activePlayers:
+        "Active players are counted by computer: each one that opened the launcher counts once a month. Computers with product analytics turned off are not in the chart.",
+      monthlyDownloads:
+        "In the monthly downloads chart, each computer counts once a month per translation.",
+      activityMonths:
+        "The activity charts show up to 12 of the latest full months and go back no further than February 2026: before that, the launcher did not collect complete data on launches.",
+      growth:
+        "The catalog chart counts the translations available now by the date they were added.",
+      adult:
+        "The game ranking leaves out adult games; all other numbers include them.",
+      updated: "The data is updated about once a day.",
+    },
   },
   languageSwitcher: {
     label: "Site language",
