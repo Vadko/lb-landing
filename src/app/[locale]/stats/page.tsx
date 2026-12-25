@@ -3,7 +3,6 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ActivityCharts } from "@/components/stats/ActivityCharts";
 import { CatalogGrowthChart } from "@/components/stats/CatalogGrowthChart";
 import { GenreChart } from "@/components/stats/GenreChart";
-import { StatsMethodology } from "@/components/stats/StatsMethodology";
 import { StatsTotals } from "@/components/stats/StatsTotals";
 import { TopGamesTable } from "@/components/stats/TopGamesTable";
 import { PageHeroSection } from "@/components/ui/PageHeroSection";
@@ -36,7 +35,6 @@ export default async function StatsPage() {
       <TopGamesTable games={catalog.topGames} />
       <GenreChart genres={catalog.genres} />
       <CatalogGrowthChart months={catalog.growth} />
-      <StatsMethodology />
     </>
   );
 }

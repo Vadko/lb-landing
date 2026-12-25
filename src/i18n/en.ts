@@ -771,26 +771,6 @@ export const en = {
       description:
         "The number of translations at the end of each month, and to date for the current one.",
     },
-    methodology: {
-      title: "How we count",
-      unique:
-        "In the game and genre rankings, each computer counts once per translation, so these numbers are lower than the total downloads.",
-      historical:
-        "All-time downloads and players include data carried over from the old version of the launcher. Repeats in that data cannot be filtered out.",
-      deleted:
-        "Downloads of deleted translations and the time played with them are not included in any number on this page.",
-      activePlayers:
-        "Active players are counted by computer: each one that opened the launcher counts once a month. Computers with product analytics turned off are not in the chart.",
-      monthlyDownloads:
-        "In the monthly downloads chart, each computer counts once a month per translation.",
-      activityMonths:
-        "The activity charts show up to 12 of the latest full months and go back no further than February 2026: before that, the launcher did not collect complete data on launches.",
-      growth:
-        "The catalog chart counts the translations available now by the date they were added.",
-      adult:
-        "The game ranking leaves out adult games; all other numbers include them.",
-      updated: "The data is updated about once a day.",
-    },
   },
   languageSwitcher: {
     label: "Site language",

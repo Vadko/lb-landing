@@ -1736,23 +1736,6 @@ p + .why-btn {
   text-align: center;
 }
 
-.stats-notes {
-  max-width: 720px;
-  margin: 0 auto;
-  padding-left: 20px;
-  list-style: disc;
-  color: var(--text-sec);
-  line-height: 1.6;
-}
-
-.stats-notes li:not(:last-child) {
-  margin-bottom: 12px;
-}
-
-.stats-notes li::marker {
-  color: var(--color-main);
-}
-
 @media (max-width: 768px) {
   .stats-section {
     margin-block: 60px;

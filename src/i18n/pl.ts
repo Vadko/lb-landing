@@ -802,26 +802,6 @@ export const pl = {
       description:
         "Liczba tłumaczeń na koniec każdego miesiąca, a dla bieżącego — na dziś.",
     },
-    methodology: {
-      title: "Jak liczymy",
-      unique:
-        "W rankingach gier i gatunków każdy komputer liczymy raz dla każdego tłumaczenia, dlatego te liczby są mniejsze niż łączna liczba pobrań.",
-      historical:
-        "Pobrania i gracze za cały okres obejmują dane przeniesione ze starej wersji launchera. Nie da się odsiać spośród nich powtórzeń.",
-      deleted:
-        "Pobrania usuniętych tłumaczeń i czas gry z nimi nie są wliczone do żadnej z liczb na tej stronie.",
-      activePlayers:
-        "Aktywnych graczy liczymy według komputerów: każdy, na którym uruchomiono launcher, liczy się raz w miesiącu. Komputery z wyłączoną analityką produktową nie są uwzględnione na wykresie.",
-      monthlyDownloads:
-        "Na miesięcznym wykresie pobrań każdy komputer liczy się raz w miesiącu dla każdego tłumaczenia.",
-      activityMonths:
-        "Wykresy aktywności pokazują najwyżej 12 ostatnich pełnych miesięcy i nie sięgają dalej niż do lutego 2026 roku: wcześniej launcher nie zbierał kompletnych danych o uruchomieniach.",
-      growth:
-        "Wykres katalogu uwzględnia tłumaczenia dostępne obecnie, według daty ich dodania.",
-      adult:
-        "Ranking gier nie obejmuje gier dla dorosłych, ale pozostałe liczby je uwzględniają.",
-      updated: "Dane są aktualizowane mniej więcej raz na dobę.",
-    },
   },
   languageSwitcher: {
     label: "Język strony",
