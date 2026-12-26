@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
 import { ActivityCharts } from "@/components/stats/ActivityCharts";
+import { AwaitedTable } from "@/components/stats/AwaitedTable";
 import { CatalogGrowthChart } from "@/components/stats/CatalogGrowthChart";
+import { GamesTable } from "@/components/stats/GamesTable";
 import { GenreChart } from "@/components/stats/GenreChart";
 import { StatsTotals } from "@/components/stats/StatsTotals";
-import { TopGamesTable } from "@/components/stats/TopGamesTable";
 import { PageHeroSection } from "@/components/ui/PageHeroSection";
 import { localizedAlternates } from "@/lib/localizedAlternates";
 import { getCatalogStats } from "@/lib/stats/catalog-stats";
 import { getMonthlyActivity } from "@/lib/stats/monthly-activity";
+
+const TOP_GAMES = 15;
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
@@ -32,7 +35,8 @@ export default async function StatsPage() {
       <PageHeroSection title={t("title")} description={t("description")} />
       <StatsTotals />
       <ActivityCharts months={activity} />
-      <TopGamesTable games={catalog.topGames} />
+      <GamesTable topGames={catalog.ranking.slice(0, TOP_GAMES)} />
+      <AwaitedTable translations={catalog.awaited} />
       <GenreChart genres={catalog.genres} />
       <CatalogGrowthChart months={catalog.growth} />
     </>

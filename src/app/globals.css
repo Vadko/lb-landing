@@ -1627,8 +1627,67 @@ p + .why-btn {
   border-top: 1px solid var(--glass-border);
 }
 
-.stats-table td:last-child {
+.stats-table__minor {
   color: var(--text-sec);
+}
+
+.stats-table__sort {
+  padding: 0;
+  text-align: inherit;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.stats-table__sort svg {
+  margin-right: 6px;
+  font-size: 0.75em;
+  opacity: 0;
+}
+
+.stats-table__sort:hover,
+.stats-table [aria-sort] .stats-table__sort {
+  color: var(--text-primary);
+}
+
+.stats-table__sort:hover svg,
+.stats-table [aria-sort] .stats-table__sort svg {
+  opacity: 1;
+}
+
+.stats-table__total :is(th, td) {
+  font-weight: 600;
+}
+
+.stats-table[aria-busy="true"] tbody {
+  opacity: 0.5;
+}
+
+.search-wrapper.stats-search {
+  width: min(400px, 100%);
+  margin: 0 auto 24px;
+}
+
+.stats-search .search-input {
+  width: 100%;
+}
+
+.stats-status {
+  text-align: center;
+}
+
+.stats-status:not(:empty) {
+  margin-top: 24px;
+}
+
+.stats-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
 }
 
 .stats-table__game {
@@ -1783,6 +1842,43 @@ p + .why-btn {
     gap: 10px;
   }
 
+  /* Поруч із трьома числами назві гри замало місця, тож числа стають під нею */
+  .stats-table--stacked :is(thead, tbody) {
+    display: block;
+  }
+
+  .stats-table--stacked tr {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 1fr;
+    align-items: end;
+  }
+
+  .stats-table--stacked tbody th {
+    grid-column: 1 / -1;
+  }
+
+  .stats-table--stacked thead th:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .stats-table--stacked :is(th:not(:first-child), td) {
+    min-width: 0;
+    padding-left: 0;
+  }
+
+  .stats-table--stacked tbody td {
+    padding-top: 0;
+    border-top: none;
+  }
+
+  .stats-table--stacked th:not([aria-sort]) .stats-table__sort svg {
+    display: none;
+  }
+
   .stats-genres {
     padding: 20px 16px;
     gap: 14px 12px;
@@ -1813,12 +1909,6 @@ p + .why-btn {
   .stats-months__value {
     text-align: right;
     font-variant-numeric: tabular-nums;
-  }
-}
-
-@media (max-width: 400px) {
-  .stats-table__image {
-    display: none;
   }
 }
 

@@ -739,17 +739,34 @@ export const en = {
     activity: {
       title: "Monthly activity",
       description:
-        "How many players opened the launcher and how many translations were downloaded in each full month.",
+        "Figures for each full month. Returning players had already opened the launcher in an earlier month.",
       players: "Active players",
+      returning: "Returning players",
       downloads: "Translation downloads",
+      hours: "Hours in games with translations",
     },
     topGames: {
       title: "Most popular games",
       description:
-        "Downloads of the game's Ukrainian translations. Each computer counts once per translation.",
+        "Downloads of the game's Ukrainian translations and the hours played with them on Steam.",
+      search: "Game or series name",
+      clearSearch: "Clear search",
       game: "Game",
-      allTime: "All time",
-      last30Days: "Last 30 days",
+      downloads: "Downloads",
+      downloads30d: "Last 30 days",
+      hours: "Hours",
+      total: "{count, plural, one {# game in total} other {# games in total}}",
+      notFound: "No game with this name in the ranking",
+      showMore: "Show more",
+      loadFailed: "Could not load the full list of games",
+      retry: "Try again",
+    },
+    awaited: {
+      title: "Most awaited translations",
+      description:
+        "Planned translations with the most players subscribed to their release.",
+      game: "Game",
+      subscribers: "Subscribers",
     },
     genres: {
       title: "Favorite genres",

@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import type { ActivityMonth } from "@/lib/stats/monthly-activity";
 import { MonthlyBars } from "./MonthlyBars";
 
-const MEASURES = ["players", "downloads"] as const;
+const MEASURES = ["players", "returning", "downloads", "hours"] as const;
 
 interface ActivityChartsProps {
   months: ActivityMonth[];
@@ -20,10 +20,10 @@ export async function ActivityCharts({ months }: ActivityChartsProps) {
         <div key={measure} className="stats-activity">
           <h3 className="stats-activity__title">{t(measure)}</h3>
           <MonthlyBars
-            months={months.map((entry) => ({
-              month: entry.month,
-              value: entry[measure],
-            }))}
+            months={months.flatMap((entry) => {
+              const value = entry[measure];
+              return value === null ? [] : { month: entry.month, value };
+            })}
           />
         </div>
       ))}

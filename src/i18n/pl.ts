@@ -770,17 +770,34 @@ export const pl = {
     activity: {
       title: "Aktywność w poszczególnych miesiącach",
       description:
-        "Ilu graczy uruchomiło launcher i ile tłumaczeń pobrano w każdym pełnym miesiącu.",
+        "Dane za każdy pełny miesiąc. Powracający gracze uruchamiali launcher już w poprzednich miesiącach.",
       players: "Aktywni gracze",
+      returning: "Powracający gracze",
       downloads: "Pobrania tłumaczeń",
+      hours: "Godziny w grach z tłumaczeniami",
     },
     topGames: {
       title: "Najpopularniejsze gry",
       description:
-        "Pobrania ukraińskich tłumaczeń gry. Każdy komputer liczymy raz dla każdego tłumaczenia.",
+        "Pobrania ukraińskich tłumaczeń gry i godziny rozegrane z nimi na Steamie.",
+      search: "Nazwa gry lub serii",
+      clearSearch: "Wyczyść wyszukiwanie",
       game: "Gra",
-      allTime: "Cały okres",
-      last30Days: "Ostatnie 30 dni",
+      downloads: "Pobrania",
+      downloads30d: "Ostatnie 30 dni",
+      hours: "Godziny",
+      total:
+        "{count, plural, one {Razem # gra} few {Razem # gry} many {Razem # gier} other {Razem # gry}}",
+      notFound: "W rankingu nie ma gry o takiej nazwie",
+      showMore: "Pokaż więcej",
+      loadFailed: "Nie udało się wczytać pełnej listy gier",
+      retry: "Spróbuj ponownie",
+    },
+    awaited: {
+      title: "Najbardziej wyczekiwane tłumaczenia",
+      description: "Planowane tłumaczenia z największą liczbą subskrybentów.",
+      game: "Gra",
+      subscribers: "Subskrybenci",
     },
     genres: {
       title: "Ulubione gatunki",

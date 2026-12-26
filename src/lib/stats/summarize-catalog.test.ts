@@ -18,16 +18,31 @@ function row(overrides: Partial<CatalogRow>): CatalogRow {
     is_adult: false,
     steam_app_id: null,
     steam_tag_ids: null,
+    status: "completed",
+    subscriptions: 0,
+    hours: 0,
     ...overrides,
   };
 }
 
 describe("summarizeCatalog", () => {
   it("adds up the translations of one game and links to their overview", () => {
-    const { games, translations, topGames } = summarizeCatalog(
+    const { games, translations, ranking } = summarizeCatalog(
       [
-        row({ slug: "a", team: "One", downloads: 5, downloads_30d: 1 }),
-        row({ slug: "a", team: "Two", downloads: 7, downloads_30d: 2 }),
+        row({
+          slug: "a",
+          team: "One",
+          downloads: 5,
+          downloads_30d: 1,
+          hours: 3,
+        }),
+        row({
+          slug: "a",
+          team: "Two",
+          downloads: 7,
+          downloads_30d: 2,
+          hours: 4,
+        }),
         row({ slug: "b", team: "One", downloads: 10, downloads_30d: 4 }),
       ],
       NOW
@@ -35,14 +50,15 @@ describe("summarizeCatalog", () => {
 
     expect({ games, translations }).toEqual({ games: 2, translations: 3 });
     expect(
-      topGames.map(({ path, downloads, downloads30d }) => ({
+      ranking.map(({ path, downloads, downloads30d, hours }) => ({
         path,
         downloads,
         downloads30d,
+        hours,
       }))
     ).toEqual([
-      { path: "/games/a", downloads: 12, downloads30d: 3 },
-      { path: "/games/b/one", downloads: 10, downloads30d: 4 },
+      { path: "/games/a", downloads: 12, downloads30d: 3, hours: 7 },
+      { path: "/games/b/one", downloads: 10, downloads30d: 4, hours: 0 },
     ]);
   });
 
@@ -52,18 +68,48 @@ describe("summarizeCatalog", () => {
       row({ name: "Main", downloads: 9 }),
     ];
 
-    expect(summarizeCatalog(rows, NOW).topGames[0].name).toBe("Main");
-    expect(summarizeCatalog(rows.reverse(), NOW).topGames[0].name).toBe("Main");
+    expect(summarizeCatalog(rows, NOW).ranking[0].name).toBe("Main");
+    expect(summarizeCatalog(rows.reverse(), NOW).ranking[0].name).toBe("Main");
   });
 
   it("leaves adult games out of the ranking but not out of the counts", () => {
-    const { games, topGames } = summarizeCatalog(
+    const { games, ranking } = summarizeCatalog(
       [row({ slug: "a", downloads: 5 }), row({ slug: "b", is_adult: true })],
       NOW
     );
 
     expect(games).toBe(2);
-    expect(topGames.map((game) => game.slug)).toEqual(["a"]);
+    expect(ranking.map((game) => game.slug)).toEqual(["a"]);
+  });
+
+  it("lists the planned translations players subscribed to, most awaited first", () => {
+    const planned = (slug: string, subscriptions: number | null) =>
+      row({ slug, status: "planned", subscriptions });
+    const { awaited } = summarizeCatalog(
+      [
+        planned("few", 3),
+        planned("many", 8),
+        planned("none", 0),
+        planned("unknown", null),
+        row({
+          slug: "adult",
+          status: "planned",
+          subscriptions: 9,
+          is_adult: true,
+        }),
+        row({ slug: "in-progress", status: "in-progress", subscriptions: 20 }),
+        // The finished translation of the same game does not hide the planned one
+        row({ slug: "many", team: "Other", status: "completed" }),
+      ],
+      NOW
+    );
+
+    expect(
+      awaited.map(({ path, subscriptions }) => ({ path, subscriptions }))
+    ).toEqual([
+      { path: "/games/many/team", subscriptions: 8 },
+      { path: "/games/few/team", subscriptions: 3 },
+    ]);
   });
 
   it("counts a game in each of its genres and puts the largest first", () => {
