@@ -19,26 +19,16 @@ export async function getMonthlyActivity(): Promise<ActivityMonth[]> {
 
   const { data, error } = await serverClient()
     .from("monthly_activity")
-    .select("month, active_players, returning_players, downloads, hours")
+    .select(
+      "month, players:active_players, returning:returning_players, downloads, hours"
+    )
     .order("month", { ascending: false })
-    .limit(MONTHS_SHOWN);
+    .limit(MONTHS_SHOWN)
+    .overrideTypes<ActivityMonth[], { merge: false }>();
 
   if (error) {
     throw new Error(`Supabase monthly_activity error: ${error.message}`);
   }
 
-  return data
-    .flatMap(
-      ({ month, active_players, returning_players, downloads, hours }) =>
-        month === null
-          ? []
-          : {
-              month: month.slice(0, 7),
-              players: active_players ?? 0,
-              returning: returning_players,
-              downloads: downloads ?? 0,
-              hours,
-            }
-    )
-    .toReversed();
+  return data.toReversed();
 }
