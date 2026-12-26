@@ -709,11 +709,11 @@ export const en = {
   stats: {
     title: "LBK Launcher in numbers",
     description:
-      "How many players use the launcher, which translations they download and how the catalog is growing.",
+      "See how many players use the launcher, which translations they download most, and how the catalog is growing.",
     totals: {
       downloads: {
         title: "{count, plural, one {Download} other {Downloads}}",
-        description: "All translation downloads, including repeat ones",
+        description: "Includes repeat downloads",
       },
       players: {
         title: "{count, plural, one {Player} other {Players}}",
@@ -721,11 +721,11 @@ export const en = {
       },
       hours: {
         title: "{count, plural, one {Hour} other {Hours}}",
-        description: "Played in games with translations",
+        description: "Time spent playing with Ukrainian translations",
       },
       games: {
         title: "{count, plural, one {Game} other {Games}}",
-        description: "Listed in the catalog",
+        description: "Games with translations in the catalog",
       },
       translations: {
         title: "{count, plural, one {Translation} other {Translations}}",
@@ -733,13 +733,13 @@ export const en = {
       },
       creators: {
         title: "{count, plural, one {Creator} other {Creators}}",
-        description: "Accounts of translators and the launcher team",
+        description: "Translators and members of the launcher team",
       },
     },
     activity: {
       title: "Monthly activity",
       description:
-        "Figures for each full month. Returning players had already opened the launcher in an earlier month.",
+        "Charts show completed months only. Returning players are those who had used the launcher in an earlier month.",
       players: "Active players",
       returning: "Returning players",
       downloads: "Translation downloads",
@@ -748,7 +748,7 @@ export const en = {
     topGames: {
       title: "Most popular games",
       description:
-        "Downloads of the game's Ukrainian translations and the hours played with them on Steam.",
+        "For each game, see Ukrainian translation downloads and hours played with those translations on Steam.",
       search: "Game or series name",
       clearSearch: "Clear search",
       game: "Game",
@@ -756,22 +756,22 @@ export const en = {
       downloads30d: "Last 30 days",
       hours: "Hours",
       total: "{count, plural, one {# game in total} other {# games in total}}",
-      notFound: "No game with this name in the ranking",
+      notFound: "No games match your search",
       showMore: "Show more",
       loadFailed: "Could not load the full list of games",
       retry: "Try again",
     },
     awaited: {
-      title: "Most awaited translations",
+      title: "Most anticipated translations",
       description:
-        "Planned translations with the most players subscribed to their release.",
+        "Planned translations with the most sign-ups for release notifications.",
       game: "Game",
       subscribers: "Subscribers",
     },
     genres: {
-      title: "Favorite genres",
+      title: "Downloads by genre",
       description:
-        "Downloads by selected Steam genre tags. A game can have several tags.",
+        "Genres are based on Steam tags. A translation download can count toward more than one genre.",
       action: "Action",
       adventure: "Adventure",
       rpg: "RPG",
@@ -784,9 +784,9 @@ export const en = {
       platformer: "Platformer",
     },
     growth: {
-      title: "How the catalog is growing",
+      title: "Catalog growth",
       description:
-        "The number of translations at the end of each month, and to date for the current one.",
+        "The number of translations in the catalog at the end of each month. The current month shows the count as of today.",
     },
   },
   languageSwitcher: {

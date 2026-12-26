@@ -735,12 +735,12 @@ export const pl = {
   stats: {
     title: "LBK Launcher w liczbach",
     description:
-      "Ilu graczy korzysta z launchera, jakie tłumaczenia pobierają i jak rośnie katalog.",
+      "Zobacz, ilu graczy korzysta z launchera, które tłumaczenia pobierają najczęściej i jak rośnie katalog.",
     totals: {
       downloads: {
         title:
           "{count, plural, one {Pobranie} few {Pobrania} many {Pobrań} other {Pobrania}}",
-        description: "Wszystkie pobrania tłumaczeń, także ponowne",
+        description: "Uwzględnia ponowne pobrania",
       },
       players: {
         title:
@@ -750,11 +750,11 @@ export const pl = {
       hours: {
         title:
           "{count, plural, one {Godzina} few {Godziny} many {Godzin} other {Godziny}}",
-        description: "Rozegrano w grach z tłumaczeniami",
+        description: "Czas gry z ukraińskimi tłumaczeniami",
       },
       games: {
         title: "{count, plural, one {Gra} few {Gry} many {Gier} other {Gry}}",
-        description: "Ujęte w katalogu",
+        description: "Gry z tłumaczeniami w katalogu",
       },
       translations: {
         title:
@@ -764,13 +764,13 @@ export const pl = {
       creators: {
         title:
           "{count, plural, one {Twórca} few {Twórcy} many {Twórców} other {Twórcy}}",
-        description: "Konta tłumaczy i zespołu launchera",
+        description: "Tłumacze i członkowie zespołu launchera",
       },
     },
     activity: {
-      title: "Aktywność w poszczególnych miesiącach",
+      title: "Aktywność miesięczna",
       description:
-        "Dane za każdy pełny miesiąc. Powracający gracze uruchamiali launcher już w poprzednich miesiącach.",
+        "Wykresy obejmują tylko zakończone miesiące. Do powracających zaliczamy graczy, którzy korzystali z launchera w którymś z wcześniejszych miesięcy.",
       players: "Aktywni gracze",
       returning: "Powracający gracze",
       downloads: "Pobrania tłumaczeń",
@@ -779,7 +779,7 @@ export const pl = {
     topGames: {
       title: "Najpopularniejsze gry",
       description:
-        "Pobrania ukraińskich tłumaczeń gry i godziny rozegrane z nimi na Steamie.",
+        "Dla każdej gry pokazujemy liczbę pobrań ukraińskich tłumaczeń i czas gry z nimi na Steamie.",
       search: "Nazwa gry lub serii",
       clearSearch: "Wyczyść wyszukiwanie",
       game: "Gra",
@@ -788,21 +788,22 @@ export const pl = {
       hours: "Godziny",
       total:
         "{count, plural, one {Razem # gra} few {Razem # gry} many {Razem # gier} other {Razem # gry}}",
-      notFound: "W rankingu nie ma gry o takiej nazwie",
+      notFound: "Nie znaleziono gier pasujących do wyszukiwania",
       showMore: "Pokaż więcej",
       loadFailed: "Nie udało się wczytać pełnej listy gier",
       retry: "Spróbuj ponownie",
     },
     awaited: {
       title: "Najbardziej wyczekiwane tłumaczenia",
-      description: "Planowane tłumaczenia z największą liczbą subskrybentów.",
+      description:
+        "Planowane tłumaczenia z największą liczbą zapisów na powiadomienia o premierze.",
       game: "Gra",
       subscribers: "Subskrybenci",
     },
     genres: {
-      title: "Ulubione gatunki",
+      title: "Pobrania według gatunku",
       description:
-        "Pobrania według wybranych tagów gatunkowych Steam. Jedna gra może mieć kilka tagów.",
+        "Gatunki określamy na podstawie tagów Steam. Jedno pobranie może być uwzględnione w kilku gatunkach.",
       action: "Akcja",
       adventure: "Przygodowe",
       rpg: "RPG",
@@ -815,9 +816,9 @@ export const pl = {
       platformer: "Platformówki",
     },
     growth: {
-      title: "Jak rośnie katalog",
+      title: "Rozwój katalogu",
       description:
-        "Liczba tłumaczeń na koniec każdego miesiąca, a dla bieżącego — na dziś.",
+        "Liczba tłumaczeń w katalogu na koniec każdego miesiąca. Dla bieżącego miesiąca podajemy stan na dziś.",
     },
   },
   languageSwitcher: {
