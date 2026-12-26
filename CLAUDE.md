@@ -109,6 +109,10 @@ Game pages show the launcher's public review threads without any way to write: n
 
 Same header and secret as `/api/revalidate`; body `{ gameId }`; `revalidateTag("reviews:<gameId>", { expire: 0 })` and `revalidateTag("game:<gameId>", { expire: 0 })`, so a takedown is never served stale and the counts in the game row change with it. lbk-admin calls it from `revalidateLandingReviews` in `src/lib/revalidate.ts` (staff replies, a type change) and from its edge functions after every applied moderation decision that does not leave the entry pending (`supabase/functions/_shared/revalidateLandingReviews.ts`, with `LB_LANDING_URL` / `LB_LANDING_REVALIDATE_SECRET` on the functions service). Without the call a game's first page of reviews stays cached for up to an hour, and its counts for hours.
 
+### Ads on translation pages
+
+`GameAd` (`src/components/game-detail/ads/`), under the sidebar's download card (after the statistics on phones), asks lbk-admin's `get-banners` edge function for a 300x250 from the browser (`src/lib/ads/fetchPageAd.ts`, `placement=site_game_page`), so the page stays cached and a revoked permission needs no deploy. Our campaign wins (`GameAdBanner`; the «Реклама» label only on a paid one). An empty slot goes to RevIQ (`GameAdNetwork`) only when the answer says `network: true`: the switch, the rollout percent and the translation's permission live in lbk-admin. Its script loads only then, so nobody else meets its cookies or consent window. Never send a visitor id: events go to `track` as `ad_events` without `userIdentifier`, after the image has loaded, by the launcher's rules (`watchBannerView.ts` mirrors its `src/renderer/utils/watchBannerView.ts`). Any failure, an ad blocker included, leaves no slot. RevIQ's script watches the DOM, so a slot that a client-side navigation adds is picked up without a call, and it sets `data-ad-status="unfilled"` on a slot it has no ad for, which `globals.css` hides together with its label.
+
 ### Catalog API and search
 
 `src/app/api/games-list/route.ts`:

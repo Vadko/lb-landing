@@ -390,6 +390,10 @@ export const uk = {
     progress: "Прогрес",
     updated: "Оновлено: {date}",
   },
+  gameAd: {
+    label: "Реклама",
+    alt: "Банер",
+  },
   gameSidebar: {
     installTitle: "Встановіть переклад",
     installText: "Завантажте LBK Launcher і встановіть переклад одним клацом",
