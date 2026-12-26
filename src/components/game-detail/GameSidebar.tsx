@@ -75,6 +75,10 @@ export async function GameSidebar({ game }: GameSidebarProps) {
         )}
       </div>
 
+      {game.slug && (
+        <GameAd key={game.id} gameId={game.id} gameSlug={game.slug} />
+      )}
+
       {/* Support */}
       {game.support_url && (
         <div className="game-sidebar-card glass-bg glass-bg--no-hover game-support-card">
@@ -178,10 +182,6 @@ export async function GameSidebar({ game }: GameSidebarProps) {
             ))}
           </div>
         </div>
-      )}
-
-      {game.slug && (
-        <GameAd key={game.id} gameId={game.id} gameSlug={game.slug} />
       )}
     </aside>
   );
