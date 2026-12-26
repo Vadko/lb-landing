@@ -750,7 +750,8 @@ export const pl = {
       hours: {
         title:
           "{count, plural, one {Godzina} few {Godziny} many {Godzin} other {Godziny}}",
-        description: "Czas gry z ukraińskimi tłumaczeniami",
+        description:
+          "Szacunkowy czas gry z tłumaczeniami na Steamie na podstawie danych graczy, którzy zgodzili się je udostępnić",
       },
       games: {
         title: "{count, plural, one {Gra} few {Gry} many {Gier} other {Gry}}",
@@ -774,12 +775,13 @@ export const pl = {
       players: "Aktywni gracze",
       returning: "Powracający gracze",
       downloads: "Pobrania tłumaczeń",
-      hours: "Godziny w grach z tłumaczeniami",
+      hours:
+        "Szacunkowy czas gry z tłumaczeniami na Steamie z danych udostępnionych przez graczy",
     },
     topGames: {
       title: "Najpopularniejsze gry",
       description:
-        "Dla każdej gry pokazujemy liczbę pobrań ukraińskich tłumaczeń i czas gry z nimi na Steamie.",
+        "Dla każdej gry pokazujemy liczbę pobrań ukraińskich tłumaczeń i szacunkowy czas gry z nimi na Steamie. Szacunek uwzględnia tylko dane graczy, którzy zgodzili się je udostępnić.",
       search: "Nazwa gry lub serii",
       clearSearch: "Wyczyść wyszukiwanie",
       game: "Gra",

@@ -721,7 +721,8 @@ export const en = {
       },
       hours: {
         title: "{count, plural, one {Hour} other {Hours}}",
-        description: "Time spent playing with Ukrainian translations",
+        description:
+          "Estimated Steam playtime with translations from players who opted to share it",
       },
       games: {
         title: "{count, plural, one {Game} other {Games}}",
@@ -743,12 +744,12 @@ export const en = {
       players: "Active players",
       returning: "Returning players",
       downloads: "Translation downloads",
-      hours: "Hours in games with translations",
+      hours: "Estimated Steam playtime with translations shared by players",
     },
     topGames: {
       title: "Most popular games",
       description:
-        "For each game, see Ukrainian translation downloads and hours played with those translations on Steam.",
+        "See Ukrainian translation downloads and estimated Steam playtime with those translations. The estimate includes only players who opted to share their playtime.",
       search: "Game or series name",
       clearSearch: "Clear search",
       game: "Game",
