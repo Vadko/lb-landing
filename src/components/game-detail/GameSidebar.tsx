@@ -19,6 +19,7 @@ import { launcherGameUrl } from "@/lib/launcherGameUrl";
 import { teamToSlug } from "@/lib/transliterate";
 import type { Game } from "@/lib/types";
 import { RocketIcon } from "../icons";
+import { GameAd } from "./ads/GameAd";
 import { ShopButtons } from "./ShopButtons";
 
 interface GameSidebarProps {
@@ -177,6 +178,10 @@ export async function GameSidebar({ game }: GameSidebarProps) {
             ))}
           </div>
         </div>
+      )}
+
+      {game.slug && (
+        <GameAd key={game.id} gameId={game.id} gameSlug={game.slug} />
       )}
     </aside>
   );

@@ -380,6 +380,10 @@ export const en = {
     progress: "Progress",
     updated: "Updated: {date}",
   },
+  gameAd: {
+    label: "Ad",
+    alt: "Banner",
+  },
   gameSidebar: {
     installTitle: "Install the translation",
     installText:

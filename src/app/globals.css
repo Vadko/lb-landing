@@ -3907,6 +3907,39 @@ input[type="search"]::-webkit-search-decoration {
   margin-bottom: 16px;
 }
 
+/* Game Ad */
+.game-ad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.game-ad-label {
+  width: 300px;
+  color: var(--text-sec);
+  font-size: 0.75rem;
+}
+
+.game-ad-box {
+  width: 300px;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.game-ad-box[data-ad] {
+  border-radius: 0;
+}
+
+.game-ad-box img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
 /* Game Achievements Card */
 .game-achievements-card {
   padding: 20px 24px;
@@ -4176,6 +4209,10 @@ input[type="search"]::-webkit-search-decoration {
 
   /* Sidebar items after "Про гру" */
   .game-sidebar-card.game-stats-card {
+    order: 6;
+  }
+
+  .game-ad {
     order: 6;
   }
 

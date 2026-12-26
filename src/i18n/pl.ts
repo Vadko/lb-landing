@@ -396,6 +396,10 @@ export const pl = {
     progress: "Postęp",
     updated: "Zaktualizowano: {date}",
   },
+  gameAd: {
+    label: "Reklama",
+    alt: "Baner",
+  },
   gameSidebar: {
     installTitle: "Zainstaluj tłumaczenie",
     installText:
