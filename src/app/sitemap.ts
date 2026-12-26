@@ -88,6 +88,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly",
       priority: 0.8,
     }),
+    ...withLocales("/stats", {
+      lastModified: new Date(),
+      changeFrequency: "daily",
+      priority: 0.6,
+    }),
     ...withLocales("/tech-stack", {
       lastModified: new Date(),
       changeFrequency: "monthly",

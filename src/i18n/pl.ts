@@ -266,6 +266,7 @@ export const pl = {
     collaboration: "Współpraca",
     guides: "Poradniki i narzędzia",
     techStack: "Stos technologiczny",
+    stats: "Statystyki",
     community: "Społeczność",
     partners: "Partnerzy",
     legal: "Informacje prawne",
@@ -709,6 +710,7 @@ export const pl = {
   },
   landingStats: {
     title: "Wybierają nas tysiące",
+    more: "Wszystkie statystyki",
     downloads: {
       title: "Pobrań",
       description: "Ile tłumaczeń pobrano w całym czasie",
@@ -728,6 +730,97 @@ export const pl = {
     dau: {
       title: "DAU",
       description: "Dzienni aktywni użytkownicy",
+    },
+  },
+  stats: {
+    title: "LBK Launcher w liczbach",
+    description:
+      "Zobacz, ilu graczy korzysta z launchera, które tłumaczenia pobierają najczęściej i jak rośnie katalog.",
+    totals: {
+      downloads: {
+        title:
+          "{count, plural, one {Pobranie} few {Pobrania} many {Pobrań} other {Pobrania}}",
+        description: "Uwzględnia ponowne pobrania",
+      },
+      players: {
+        title:
+          "{count, plural, one {Gracz} few {Gracze} many {Graczy} other {Gracze}}",
+        description: "Uruchomili launcher lub pobrali tłumaczenie",
+      },
+      hours: {
+        title:
+          "{count, plural, one {Godzina} few {Godziny} many {Godzin} other {Godziny}}",
+        description:
+          "Szacunkowy czas gry z tłumaczeniami na Steamie na podstawie danych graczy, którzy zgodzili się je udostępnić",
+      },
+      games: {
+        title: "{count, plural, one {Gra} few {Gry} many {Gier} other {Gry}}",
+        description: "Gry z tłumaczeniami w katalogu",
+      },
+      translations: {
+        title:
+          "{count, plural, one {Tłumaczenie} few {Tłumaczenia} many {Tłumaczeń} other {Tłumaczenia}}",
+        description: "Gotowe, w trakcie prac i planowane",
+      },
+      creators: {
+        title:
+          "{count, plural, one {Twórca} few {Twórcy} many {Twórców} other {Twórcy}}",
+        description: "Tłumacze i członkowie zespołu launchera",
+      },
+    },
+    activity: {
+      title: "Aktywność miesięczna",
+      description:
+        "Wykresy obejmują tylko zakończone miesiące. Do powracających zaliczamy graczy, którzy korzystali z launchera w którymś z wcześniejszych miesięcy.",
+      players: "Aktywni gracze",
+      returning: "Powracający gracze",
+      downloads: "Pobrania tłumaczeń",
+      hours:
+        "Szacunkowy czas gry z tłumaczeniami na Steamie z danych udostępnionych przez graczy",
+    },
+    topGames: {
+      title: "Najpopularniejsze gry",
+      description:
+        "Dla każdej gry pokazujemy liczbę pobrań ukraińskich tłumaczeń i szacunkowy czas gry z nimi na Steamie. Szacunek uwzględnia tylko dane graczy, którzy zgodzili się je udostępnić.",
+      search: "Nazwa gry lub serii",
+      clearSearch: "Wyczyść wyszukiwanie",
+      game: "Gra",
+      downloads: "Pobrania",
+      downloads30d: "Ostatnie 30 dni",
+      hours: "Godziny",
+      total:
+        "{count, plural, one {Razem # gra} few {Razem # gry} many {Razem # gier} other {Razem # gry}}",
+      notFound: "Nie znaleziono gier pasujących do wyszukiwania",
+      showMore: "Pokaż więcej",
+      loadFailed: "Nie udało się wczytać pełnej listy gier",
+      retry: "Spróbuj ponownie",
+    },
+    awaited: {
+      title: "Najbardziej wyczekiwane tłumaczenia",
+      description:
+        "Planowane tłumaczenia z największą liczbą zapisów na powiadomienia o premierze.",
+      game: "Gra",
+      subscribers: "Subskrybenci",
+    },
+    genres: {
+      title: "Pobrania według gatunku",
+      description:
+        "Gatunki określamy na podstawie tagów Steam. Jedno pobranie może być uwzględnione w kilku gatunkach.",
+      action: "Akcja",
+      adventure: "Przygodowe",
+      rpg: "RPG",
+      horror: "Horror",
+      shooter: "Strzelanki",
+      strategy: "Strategie",
+      puzzle: "Logiczne",
+      survival: "Survival",
+      simulation: "Symulacje",
+      platformer: "Platformówki",
+    },
+    growth: {
+      title: "Rozwój katalogu",
+      description:
+        "Liczba tłumaczeń w katalogu na koniec każdego miesiąca. Dla bieżącego miesiąca podajemy stan na dziś.",
     },
   },
   languageSwitcher: {

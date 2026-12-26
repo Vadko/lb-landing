@@ -17,6 +17,8 @@ interface CardGridSectionProps {
   gridClassName?: string;
   /** Section content (the cards) */
   children: ReactNode;
+  /** Centered content under the grid (optional) */
+  footer?: ReactNode;
 }
 
 export function CardGridSection({
@@ -28,6 +30,7 @@ export function CardGridSection({
   className = "",
   gridClassName = "",
   children,
+  footer,
 }: CardGridSectionProps) {
   const textAlignClass = centerText ? "center" : "";
   const gridColumnsClass = `card-grid-cols-${columns}`;
@@ -49,6 +52,7 @@ export function CardGridSection({
         >
           {children}
         </div>
+        {footer && <div className="card-grid-footer">{footer}</div>}
       </div>
     </section>
   );

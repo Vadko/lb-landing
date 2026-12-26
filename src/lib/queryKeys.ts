@@ -22,4 +22,7 @@ export const queryKeys = {
   landing: {
     stats: ["landing", "stats"] as const,
   },
+  stats: {
+    games: ["stats", "games"] as const,
+  },
 } as const;
