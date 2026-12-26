@@ -3932,6 +3932,11 @@ input[type="search"]::-webkit-search-decoration {
   border-radius: 0;
 }
 
+/* RevIQ's script marks a slot it has no ad for */
+.game-ad:has([data-ad-status="unfilled"]) {
+  display: none;
+}
+
 .game-ad-box img {
   display: block;
   width: 100%;
