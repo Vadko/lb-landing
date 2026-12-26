@@ -1,20 +1,23 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { useEffect, useEffectEvent } from "react";
+import { useEffect, useState } from "react";
 import { loadNetworkScript } from "@/lib/ads/loadNetworkScript";
 
-interface GameAdNetworkProps {
-  onFail: () => void;
-}
-
-export function GameAdNetwork({ onFail }: GameAdNetworkProps) {
+export function GameAdNetwork() {
   const t = useTranslations("gameAd");
-  const fail = useEffectEvent(onFail);
+  const [isBroken, setIsBroken] = useState(false);
 
   useEffect(() => {
-    loadNetworkScript().catch(() => fail());
+    loadNetworkScript().then(
+      () => setIsBroken(false),
+      () => setIsBroken(true)
+    );
   }, []);
+
+  if (isBroken) {
+    return null;
+  }
 
   return (
     <div className="game-ad">

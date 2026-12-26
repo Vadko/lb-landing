@@ -9,6 +9,7 @@ function appendScript(): Promise<void> {
     script.onload = () => resolve();
     script.onerror = () => {
       script.remove();
+      shared.loading = undefined;
       reject(new Error("The ad network script did not load"));
     };
     document.head.appendChild(script);

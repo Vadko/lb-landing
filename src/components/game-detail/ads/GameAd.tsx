@@ -14,6 +14,10 @@ export function GameAd({ gameId, gameSlug }: GameAdProps) {
   const [ad, setAd] = useState<PageAd | null>(null);
 
   useEffect(() => {
+    // Next runs effects again when Back shows a kept page, and that page already has its ad
+    if (ad) {
+      return;
+    }
     const request = new AbortController();
     void fetchPageAd(gameId, gameSlug, request.signal).then((next) => {
       if (!request.signal.aborted) {
@@ -21,14 +25,14 @@ export function GameAd({ gameId, gameSlug }: GameAdProps) {
       }
     });
     return () => request.abort();
-  }, [gameId, gameSlug]);
+  }, [ad, gameId, gameSlug]);
 
   if (!ad) {
     return null;
   }
   return ad.kind === "banner" ? (
-    <GameAdBanner key={ad.serveId} banner={ad.banner} serveId={ad.serveId} />
+    <GameAdBanner banner={ad.banner} serveId={ad.serveId} />
   ) : (
-    <GameAdNetwork onFail={() => setAd(null)} />
+    <GameAdNetwork />
   );
 }
