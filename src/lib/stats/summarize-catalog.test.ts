@@ -18,8 +18,6 @@ function row(overrides: Partial<CatalogRow>): CatalogRow {
     is_adult: false,
     steam_app_id: null,
     steam_tag_ids: null,
-    status: "completed",
-    subscriptions: 0,
     hours: 0,
     ...overrides,
   };
@@ -82,36 +80,6 @@ describe("summarizeCatalog", () => {
     expect(ranking.map((game) => game.slug)).toEqual(["a"]);
   });
 
-  it("lists the planned translations players subscribed to, most awaited first", () => {
-    const planned = (slug: string, subscriptions: number | null) =>
-      row({ slug, status: "planned", subscriptions });
-    const { awaited } = summarizeCatalog(
-      [
-        planned("few", 3),
-        planned("many", 8),
-        planned("none", 0),
-        planned("unknown", null),
-        row({
-          slug: "adult",
-          status: "planned",
-          subscriptions: 9,
-          is_adult: true,
-        }),
-        row({ slug: "in-progress", status: "in-progress", subscriptions: 20 }),
-        // The finished translation of the same game does not hide the planned one
-        row({ slug: "many", team: "Other", status: "completed" }),
-      ],
-      NOW
-    );
-
-    expect(
-      awaited.map(({ path, subscriptions }) => ({ path, subscriptions }))
-    ).toEqual([
-      { path: "/games/many/team", subscriptions: 8 },
-      { path: "/games/few/team", subscriptions: 3 },
-    ]);
-  });
-
   it("counts a game in each of its genres and puts the largest first", () => {
     const { genres } = summarizeCatalog(
       [
@@ -132,12 +100,11 @@ describe("summarizeCatalog", () => {
     expect(genres.find(({ genre }) => genre === "action")?.downloads).toBe(0);
   });
 
-  it("accumulates the catalog over the last twelve Kyiv months", () => {
+  it("accumulates the catalog over the last twelve months", () => {
     const { growth } = summarizeCatalog(
       [
         row({ created_at: "2025-11-10T12:00:00Z" }),
-        // Already February in Kyiv
-        row({ created_at: "2026-01-31T22:30:00Z" }),
+        row({ created_at: "2026-02-01T00:00:00Z" }),
         row({ created_at: "2026-12-01T12:00:00Z" }),
       ],
       NOW

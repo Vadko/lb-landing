@@ -2,7 +2,6 @@ import { teamToSlug } from "@/lib/transliterate";
 import type { Game } from "@/lib/types";
 import { GENRE_TAGS, GENRES, type Genre } from "./genres";
 
-const AWAITED_LIMIT = 10;
 const GROWTH_MONTHS = 12;
 
 export type CatalogRow = Pick<
@@ -19,9 +18,18 @@ export type CatalogRow = Pick<
   | "is_adult"
   | "steam_app_id"
   | "steam_tag_ids"
-  | "status"
-  | "subscriptions"
 > & { hours: number };
+
+type EntryRow = Pick<
+  CatalogRow,
+  | "slug"
+  | "name"
+  | "team"
+  | "capsule_path"
+  | "banner_path"
+  | "updated_at"
+  | "steam_app_id"
+>;
 
 export interface GameEntry {
   slug: string;
@@ -38,10 +46,6 @@ export interface RankedGame extends GameEntry {
   hours: number;
 }
 
-export interface AwaitedTranslation extends GameEntry {
-  subscriptions: number;
-}
-
 export interface GenreDownloads {
   genre: Genre;
   downloads: number;
@@ -56,22 +60,16 @@ export interface CatalogSummary {
   games: number;
   translations: number;
   ranking: RankedGame[];
-  awaited: AwaitedTranslation[];
   genres: GenreDownloads[];
   growth: CatalogMonth[];
 }
 
-// sv-SE prints a year and month as 2026-12
-const kyivMonth = new Intl.DateTimeFormat("sv-SE", {
-  year: "numeric",
-  month: "2-digit",
-  timeZone: "Europe/Kyiv",
-});
-
 function lastMonths(now: Date, count: number): string[] {
-  const [year, month] = kyivMonth.format(now).split("-").map(Number);
+  const first = now.getUTCMonth() - count + 1;
   return Array.from({ length: count }, (_, index) =>
-    new Date(Date.UTC(year, month - count + index, 1)).toISOString().slice(0, 7)
+    new Date(Date.UTC(now.getUTCFullYear(), first + index, 1))
+      .toISOString()
+      .slice(0, 7)
   );
 }
 
@@ -85,7 +83,10 @@ function groupBySlug(rows: CatalogRow[]): CatalogRow[][] {
   return [...groups.values()];
 }
 
-function toEntry(row: CatalogRow, path: string): GameEntry {
+const teamPath = (row: EntryRow) =>
+  `/games/${row.slug}/${teamToSlug(row.team)}`;
+
+export function toEntry(row: EntryRow, path = teamPath(row)): GameEntry {
   return {
     slug: row.slug,
     name: row.name,
@@ -96,9 +97,6 @@ function toEntry(row: CatalogRow, path: string): GameEntry {
   };
 }
 
-const teamPath = (row: CatalogRow) =>
-  `/games/${row.slug}/${teamToSlug(row.team)}`;
-
 function toRankedGame(translations: CatalogRow[]): RankedGame {
   // Translations of one game can name it differently, and the query returns them in no order
   const main = translations.reduce((best, t) =>
@@ -107,7 +105,7 @@ function toRankedGame(translations: CatalogRow[]): RankedGame {
   return {
     ...toEntry(
       main,
-      translations.length === 1 ? teamPath(main) : `/games/${main.slug}`
+      translations.length === 1 ? undefined : `/games/${main.slug}`
     ),
     downloads: translations.reduce((sum, t) => sum + (t.downloads ?? 0), 0),
     downloads30d: translations.reduce((sum, t) => sum + t.downloads_30d, 0),
@@ -120,7 +118,7 @@ export function summarizeCatalog(
   now: Date
 ): CatalogSummary {
   const games = groupBySlug(rows);
-  const added = rows.map((row) => kyivMonth.format(new Date(row.created_at)));
+  const added = rows.map((row) => row.created_at.slice(0, 7));
 
   return {
     games: games.length,
@@ -129,15 +127,6 @@ export function summarizeCatalog(
       .filter((translations) => !translations.some((t) => t.is_adult))
       .map(toRankedGame)
       .sort((a, b) => b.downloads - a.downloads),
-    awaited: rows
-      .filter((row) => row.status === "planned" && !row.is_adult)
-      .map((row) => ({
-        ...toEntry(row, teamPath(row)),
-        subscriptions: row.subscriptions ?? 0,
-      }))
-      .filter((translation) => translation.subscriptions > 0)
-      .sort((a, b) => b.subscriptions - a.subscriptions)
-      .slice(0, AWAITED_LIMIT),
     genres: GENRES.map((genre) => ({
       genre,
       downloads: rows
